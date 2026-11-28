@@ -481,7 +481,7 @@ html[lang="ar"] .ddp a span{font-size:14px!important}
           <li><span data-en="Work" data-ar="العمل">Work</span><b data-en="Apse mural" data-ar="جدارية الحنية">Apse mural</b></li>
           <li><span data-en="Artist" data-ar="الفنان">Artist</span><b>Hany Magdy</b></li>
         </ul>
-        <a class="btn btn-orange btn-pulse" href="pantocrator/"><span data-en="View the case study" data-ar="شاهد دراسة الحالة">View the case study</span></a>
+        <a class="btn btn-orange btn-pulse" id="caseBtn" href="#work"><span data-en="View the case study" data-ar="شاهد دراسة الحالة">View the case study</span></a>
       </div>
     </div>
   </div></section>
@@ -677,6 +677,7 @@ if(caseBtn) caseBtn.addEventListener('click',function(){openBySlug('mural');});
 var caseMedia=document.getElementById('caseMedia');
 if(caseMedia){
   caseMedia.addEventListener('click',function(){openBySlug('mural');});
+  var cb=document.getElementById('caseBtn');if(cb)cb.addEventListener('click',function(e){e.preventDefault();openBySlug('mural');});
   caseMedia.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openBySlug('mural');}});
 }
 document.getElementById('sendBrief').addEventListener('click',function(){
