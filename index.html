@@ -67,8 +67,11 @@ header.nav.navhide{transform:translateY(-110%)}
 @keyframes lgr{from{clip-path:inset(0 100% 0 0);opacity:.2}to{clip-path:inset(0 0 0 0);opacity:1}}
 @keyframes lgrr{from{clip-path:inset(0 0 0 100%);opacity:.2}to{clip-path:inset(0 0 0 0);opacity:1}}
 @keyframes lgg{0%,100%{filter:drop-shadow(0 0 0 rgba(247,154,45,0))}50%{filter:drop-shadow(0 0 7px rgba(247,154,45,.75))}}
+.nav .gs{display:none}
 @media(max-width:799px){
 body{padding-top:56px}
+.nav .gf{display:none}
+.nav .gs{display:inline}
 header.nav{height:56px}
 .nav .r{display:none}
 .langbtn{margin-inline-start:auto}
@@ -77,6 +80,7 @@ header.nav{height:56px}
 }
 @media(max-width:480px){
 .ddp{grid-template-columns:1fr;gap:14px}
+.nav .l>a,.nav .ddt{letter-spacing:.02em;margin-inline-end:10px}
 }
 @media(max-width:380px){
 header.nav{padding:0 6px}
@@ -451,6 +455,7 @@ html[lang="ar"] .grp h3,html[lang="ar"] .grp p{letter-spacing:0;text-transform:n
       </span>
     </span>
     <a href="#contact" data-spy="contact"><span data-en="Contact" data-ar="تواصل">Contact</span></a>
+    <a class="gl" href="https://hany-magdy.github.io/"><span class="gf" data-en="Graphic Design" data-ar="التصميم الجرافيك">Graphic Design</span><span class="gs" data-en="Graphic" data-ar="جرافيك">Graphic</span></a>
   </nav>
   <a class="r" href="https://www.behance.net/hanymagdy6" target="_blank" rel="noopener">Behance</a>
   <button class="langbtn" id="langToggle" type="button" aria-label="Language">عربي</button>
