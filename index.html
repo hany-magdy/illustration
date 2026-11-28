@@ -413,6 +413,26 @@ html[lang="ar"] .l a span,html[lang="ar"] .l .ddt span{font-size:14px!important}
 html[lang="ar"] .l a span,html[lang="ar"] .l .ddt span{font-size:12.5px!important}
 }
 html[lang="ar"] .ddp a span{font-size:14px!important}
+
+/* main project: whole portrait image, no crop */
+.case-main{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center}
+.case-main .case-media{display:block;background:#142e45}
+.case-main .case-media img,.case-main .case-media img:first-child{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block}
+.case-main .case-body .chip{white-space:normal}
+.case-main .case-body h3{font-size:clamp(30px,3.4vw,44px)}
+.case-main .btn-outline{border-color:#fff;color:#fff}
+@media(max-width:900px){.case-main{grid-template-columns:1fr}}
+/* work groups */
+.grp{grid-column:1/-1;margin-top:18px}
+.grp:first-child{margin-top:0}
+.grp h3{font-size:clamp(24px,3vw,32px);margin:0 0 4px;color:var(--navy)}
+.grp p{margin:0;color:var(--muted);font-size:16px}
+.grp i{display:block;height:3px;width:56px;background:var(--orange);margin-top:12px;border-radius:2px}
+html[lang="ar"] .grp h3,html[lang="ar"] .grp p{letter-spacing:0;text-transform:none}
+.gtag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:var(--navy);border-radius:99px;padding:3px 9px;margin-inline-end:6px}
+.gtag.g-personal{background:var(--orange);color:#1a2330}
+.gtag.g-studio{background:#5b6b7a}
+html[lang="ar"] .gtag{letter-spacing:0;text-transform:none;font-size:13px}
 </style>
 </head>
 <body>
@@ -462,26 +482,26 @@ html[lang="ar"] .ddp a span{font-size:14px!important}
 <div class="marquee" aria-hidden="true"><div class="mqrow mqen"><div class="mqt" id="mqEn"></div></div><div class="mqrow mqar"><div class="mqt" id="mqAr"></div></div></div>
 
   <!-- CASE STUDY -->
-  <section><div class="wrap">
-    <div class="eyebrow" data-en="Case study" data-ar="دراسة حالة">Case study</div>
+  <section id="featured"><div class="wrap">
+    <div class="eyebrow" data-en="Main project" data-ar="المشروع الرئيسي">Main project</div>
     <h2 data-en="Christ Pantocrator, Apse Mural" data-ar="المسيح ضابط الكل، جدارية الحنية">Christ Pantocrator, Apse Mural</h2>
     <div class="rule"></div>
-    <div class="case" style="margin-top:28px">
+    <div class="case case-main" style="margin-top:28px">
       <div class="case-media" id="caseMedia" role="button" tabindex="0" aria-label="Open the full mural gallery" style="cursor:pointer">
-        <img src="images/mural-front.jpg" alt="The finished Christ Pantocrator apse mural" loading="lazy">
-        <img src="images/mp-01.jpg" alt="The empty church wall before work began" loading="lazy">
-        <img src="images/mp-08.jpg" alt="The mural in progress" loading="lazy">
+        <img src="images/mural-front.jpg" width="750" height="1000" alt="The finished Christ Pantocrator apse mural with the four living creatures">
       </div>
       <div class="case-body">
-        <span class="chip" data-en="Mural · 55 images" data-ar="جداريات · 55 صورة">Mural · 55 images</span>
+        <span class="chip" data-en="Sacred and iconographic work" data-ar="عمل مقدس وأيقوني">Sacred and iconographic work</span>
         <h3 data-en="From blank wall to finished mural" data-ar="من الحائط الفارغ إلى الجدارية المكتملة">From blank wall to finished mural</h3>
-        <p style="color:#d5e0ea" data-en="The full story of the mural, from the blank wall to the gold." data-ar="قصة الجدارية كاملة، من الحائط الفارغ إلى الذهب.">The full story of the mural, from the blank wall to the gold.</p>
+        <p style="color:#d5e0ea" data-en="Christ Pantocrator painted by hand on the apse wall, with the four living creatures around the gold mandorla. See the face, the clothing, the gold and each creature in large, clear photos." data-ar="المسيح ضابط الكل مرسوم بيدي على جدار الحنية، وحوله الأحياء الأربعة حول الهالة الذهبية. شاهد الوجه والملابس والذهب وكل واحد من الأحياء الأربعة في صور كبيرة وواضحة.">Christ Pantocrator painted by hand on the apse wall, with the four living creatures around the gold mandorla. See the face, the clothing, the gold and each creature in large, clear photos.</p>
         <ul class="case-list">
-          <li><span data-en="Subject" data-ar="الموضوع">Subject</span><b data-en="Christ Pantocrator" data-ar="المسيح ضابط الكل">Christ Pantocrator</b></li>
-          <li><span data-en="Work" data-ar="العمل">Work</span><b data-en="Apse mural" data-ar="جدارية الحنية">Apse mural</b></li>
-          <li><span data-en="Artist" data-ar="الفنان">Artist</span><b>Hany Magdy</b></li>
+          <li><span data-en="Work dimensions" data-ar="مقاس العمل">Work dimensions</span><b data-en="370 × 350 cm" data-ar="370 × 350 سم">370 × 350 cm</b></li>
+          <li><span data-en="Material" data-ar="الخامات">Material</span><b data-en="Acrylic and gold" data-ar="أكريليك وذهب">Acrylic and gold</b></li>
+          <li><span data-en="Location" data-ar="الموقع">Location</span><b data-en="Archangel Michael Church, Al-Fikriya, Minya" data-ar="كنيسة الملاك ميخائيل الفكرية، المنيا">Archangel Michael Church, Al-Fikriya, Minya</b></li>
+          <li><span data-en="Year" data-ar="السنة">Year</span><b>2026</b></li>
         </ul>
-        <a class="btn btn-orange btn-pulse" id="caseBtn" href="#work"><span data-en="View the case study" data-ar="شاهد دراسة الحالة">View the case study</span></a>
+        <a class="btn btn-orange btn-pulse" id="caseBtn" href="pantocrator/"><span data-en="View the project" data-ar="شاهد المشروع">View the project</span></a>
+        <a class="btn btn-outline btn-pulse" id="caseGalleryBtn" href="#featured" style="margin-inline-start:10px"><span data-en="Open the gallery" data-ar="افتح المعرض">Open the gallery</span></a>
       </div>
     </div>
   </div></section>
@@ -494,6 +514,9 @@ html[lang="ar"] .ddp a span{font-size:14px!important}
     <p class="muted" style="max-width:62ch" data-en="Tap any group to open its full gallery right here. Use the filters to jump to the kind of work you need." data-ar="اضغط على أي مجموعة لتفتح معرضها الكامل هنا. استخدم الفلاتر لتصل إلى نوع العمل الذي تريده.">Tap any group to open its full gallery right here. Use the filters to jump to the kind of work you need.</p>
     <div class="filters" role="group" aria-label="Filter projects">
       <button class="fbtn active" data-filter="all" type="button" data-en="All" data-ar="الكل">All</button>
+      <button class="fbtn" data-filter="g:sacred" type="button" data-en="Sacred work" data-ar="أعمال مقدسة">Sacred work</button>
+      <button class="fbtn" data-filter="g:personal" type="button" data-en="Personal work" data-ar="أعمال شخصية">Personal work</button>
+      <button class="fbtn" data-filter="g:studio" type="button" data-en="Studio and process" data-ar="المرسم والمراحل">Studio and process</button>
       <button class="fbtn" data-filter="icons" type="button" data-en="Icons" data-ar="الأيقونات">Icons</button>
       <button class="fbtn" data-filter="mural" type="button" data-en="Mural" data-ar="الجداريات">Mural</button>
       <button class="fbtn" data-filter="studies" type="button" data-en="Studies" data-ar="دراسات">Studies</button>
@@ -603,11 +626,20 @@ function coverOf(p){ return galList(p)[0]; }
 var isAr=function(){return document.documentElement.lang==='ar';};function L(p,k){return (isAr()&&p[k+'_ar'])||p[k];}
 var curFilter='all';
 var grid=document.getElementById('workGrid');
+var GROUPS={
+ sacred:{t:'Sacred and iconographic work',t_ar:'أعمال مقدسة وأيقونية',d:'Byzantine and Coptic icons and the church mural, painted in the sacred tradition.',d_ar:'أيقونات بيزنطية وقبطية وجدارية الكنيسة، مرسومة على التقليد المقدس.',l:'Sacred work',l_ar:'عمل مقدس'},
+ personal:{t:'Personal artistic work and studies',t_ar:'أعمال فنية شخصية ودراسات',d:'My own artistic practice: classical studies and experiments in printmaking.',d_ar:'ممارستي الفنية الشخصية: دراسات كلاسيكية وتجارب في الطباعة الفنية.',l:'Personal work',l_ar:'عمل شخصي'},
+ studio:{t:'Studio, exhibitions and process',t_ar:'المرسم والمعارض ومراحل العمل',d:'How the work is made, and where it has been shown.',d_ar:'كيف تُنجز الأعمال، وأين عُرضت.',l:'Studio and process',l_ar:'المرسم والمراحل'}
+};
+var GOF={byzantine:'sacred',coptic:'sacred',mural:'sacred',classical:'personal',printmaking:'personal',exhibitions:'studio',process:'studio',stages:'studio'};
 function render(filter){
   curFilter=filter;grid.innerHTML='';
-  projects.filter(function(p){return filter==='all'||p.cat===filter;}).forEach(function(p){
+  var lastG=null;
+  projects.filter(function(p){var g=GOF[p.slug];return filter==='all'||p.cat===filter||filter==='g:'+g;}).forEach(function(p){
+    var gk=GOF[p.slug],G=GROUPS[gk];
+    if(gk!==lastG){lastG=gk;var h=document.createElement('div');h.className='grp';h.innerHTML='<h3>'+(isAr()?G.t_ar:G.t)+'</h3><p>'+(isAr()?G.d_ar:G.d)+'</p><i></i>';grid.appendChild(h);}
     var b=document.createElement('button'); b.type='button'; b.className='workcard';
-    b.innerHTML='<img loading="lazy" src="'+coverOf(p)+'"'+(p.cpos?' style="object-position:'+p.cpos+'"':(p.cfit?' style="object-fit:contain;background:#b9c9e6"':''))+' alt="'+L(p,'title')+' — '+L(p,'catLabel')+'"><div class="pad"><span class="tag">'+L(p,'catLabel')+'</span><h3>'+L(p,'title')+'</h3><p>'+L(p,'desc')+'</p><div class="meta"><span>'+galList(p).length+(isAr()?' صورة':' images')+'</span><span>'+(isAr()?'هاني مجدي':'Hany Magdy')+'</span></div></div>';
+    b.innerHTML='<img loading="lazy" src="'+coverOf(p)+'"'+(p.cpos?' style="object-position:'+p.cpos+'"':(p.cfit?' style="object-fit:contain;background:#b9c9e6"':''))+' alt="'+L(p,'title')+' — '+L(p,'catLabel')+'"><div class="pad"><span class="gtag g-'+gk+'">'+(isAr()?G.l_ar:G.l)+'</span><span class="tag">'+L(p,'catLabel')+'</span><h3>'+L(p,'title')+'</h3><p>'+L(p,'desc')+'</p><div class="meta"><span>'+galList(p).length+(isAr()?' صورة':' images')+'</span><span>'+(isAr()?'هاني مجدي':'Hany Magdy')+'</span></div></div>';
     b.addEventListener('click',function(){openProject(p);});
     grid.appendChild(b);
   });
@@ -677,7 +709,7 @@ if(caseBtn) caseBtn.addEventListener('click',function(){openBySlug('mural');});
 var caseMedia=document.getElementById('caseMedia');
 if(caseMedia){
   caseMedia.addEventListener('click',function(){openBySlug('mural');});
-  var cb=document.getElementById('caseBtn');if(cb)cb.addEventListener('click',function(e){e.preventDefault();openBySlug('mural');});
+  var cb=document.getElementById('caseBtn');if(cb)cb.addEventListener('click',function(){cb.setAttribute('href','pantocrator/'+(isAr()?'?lang=ar':''));});
   caseMedia.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openBySlug('mural');}});
 }
 document.getElementById('sendBrief').addEventListener('click',function(){
@@ -841,6 +873,7 @@ document.getElementById('langToggle').addEventListener('click',function(){
 (function(){var role=document.querySelector(".nothing");var w=document.querySelectorAll('.hero h1 .wr');function f(){var a=document.documentElement.lang==='ar';if(w.length===2){w[0].textContent=a?'هاني':'Hany';w[1].textContent=a?'مجدي':'Magdy';}var n=document.querySelector('.about-name');if(n)n.textContent=a?'هاني مجدي':'Hany Magdy';}
 new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();
 new MutationObserver(function(){render(curFilter);}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+if(/[?&]lang=ar/.test(location.search))document.getElementById('langToggle').click();
 </script>
 </body>
 </html>
