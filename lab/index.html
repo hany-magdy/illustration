@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Hany Magdy, iconographer in Minya and Cairo. Byzantine and Coptic icons, murals, classical studies and printmaking.">
+<meta property="og:type" content="website"><meta property="og:title" content="Hany Magdy, Iconographer"><meta property="og:description" content="Hany Magdy, iconographer in Minya and Cairo. Byzantine and Coptic icons, murals, classical studies and printmaking."><meta property="og:url" content="https://hany-magdy.github.io/illustration/"><link rel="icon" type="image/png" href="../images/favicon.png">
+<title>Hany Magdy, Iconographer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* Original site fonts — his own font files, exactly as the original @font-face */
+@font-face{font-family:Anton;src:url("../fonts/Anton.ttf") format("truetype")}
+@font-face{font-family:"DM Serif Display";src:url("../fonts/DMSerif.ttf") format("truetype")}
+@font-face{font-family:Poppins;src:url("../fonts/Poppins.ttf") format("truetype");font-weight:600}
+:root{
+  --navy:#1b3d5a; --navy-2:#132e46; --navy-3:#0f2538;
+  --orange:#f79a2d; --orange-2:#e8891a;
+  --paper:#ffffff; --paper-2:#f6f3ee; --ink:#1a2330; --muted:#5b6b7d;
+  --line:#e7e0d6; --card:#fff;
+  --radius:18px;
+}
+/*DARKLOCK*/:root{ --paper:#0f1c2a; --paper-2:#132636; --ink:#eef2f5; --muted:#a9b8c6; --line:#243a4f; --card:#162c40; }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+[dir="rtl"] body{font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;line-height:1.02;letter-spacing:-.02em}
+h2{font-size:clamp(36px,5vw,58px);margin:0}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--orange-2)}
+.rule{height:4px;background:var(--orange);border-radius:99px;margin:14px 0 0}
+/* header — restored from the original site: fixed dark bar, links on one side, Behance + language pill + animated H logo on the other */
+body{padding-top:60px}
+#sbar{position:fixed;top:0;left:0;right:0;height:3px;background:var(--orange);transform:scaleX(0);transform-origin:left;z-index:120;pointer-events:none}
+[dir="rtl"] #sbar{transform-origin:right}
+header.nav{position:fixed;top:0;left:0;right:0;width:100%;z-index:100;background:#123553;color:#fff;border-bottom:2px solid var(--orange);height:60px;display:flex;flex-direction:row;flex-wrap:nowrap;align-items:center;gap:10px;padding:0 clamp(10px,2.5vw,40px);transition:transform .3s ease}
+header.nav.navhide{transform:translateY(-110%)}
+.nav .l{display:flex;flex-wrap:nowrap;align-items:stretch;white-space:nowrap;min-width:0;flex:0 1 auto;height:100%}
+.nav .l>a,.nav .ddt{position:relative;display:inline-flex;align-items:center;height:100%;color:#e8e2d5;text-decoration:none;font-size:clamp(10px,1.25vw,13px);font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-inline-end:clamp(8px,1.6vw,22px);transition:color .18s ease}
+.nav .l>a:after,.nav .ddt:after,.nav .r:after{content:"";position:absolute;left:0;right:0;bottom:14px;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .2s ease-out}
+[dir="rtl"] .nav .l>a:after,[dir="rtl"] .nav .ddt:after,[dir="rtl"] .nav .r:after{transform-origin:right}
+.nav .l>a:hover,.nav .r:hover,.dd.hov .ddt,.dd.open .ddt{color:var(--orange)}
+.nav .l>a:hover:after,.nav .r:hover:after,.dd.hov .ddt:after,.dd.open .ddt:after,.nav .l>a.active:after,.nav .ddt.active:after{transform:scaleX(1)}
+.nav .dd{position:relative;display:flex}
+.nav .ddt{cursor:pointer}
+.nav .ddt .car{font-size:15px;margin-inline-start:6px;line-height:1}
+.ddp{position:fixed;top:60px;inset-inline-start:clamp(10px,2.5vw,40px);width:min(560px,calc(100vw - 20px));background:#0d2b45;display:none;grid-template-columns:1fr 1fr;gap:20px 36px;padding:24px 28px;border-bottom:2px solid var(--orange);z-index:101}
+.dd.open .ddp,.dd.hov .ddp{display:grid}
+.ddp a{font-family:Anton,Impact,sans-serif;font-size:20px;letter-spacing:.08em;text-transform:uppercase;color:#f5f1e8;text-decoration:none;border-bottom:1px solid rgba(245,241,238,.5);padding-bottom:9px;display:block}
+.ddp a:hover{color:var(--orange)}
+.nav .r{position:relative;margin-inline-start:auto;color:#e8e2d5;text-decoration:none;font-size:clamp(10px,1.25vw,13px);font-weight:600;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;transition:color .18s ease}
+.nav .r:after{bottom:-6px}
+.langbtn{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:58px;height:34px;padding:0 16px;line-height:1.2;background:none;border:1px solid rgba(245,241,238,.9);color:#f5f1e8;border-radius:99px;font-size:16px;font-weight:600;cursor:pointer;font-family:inherit;position:relative}
+.langbtn::after{content:"";position:absolute;inset:-6px}
+.nav .mono{flex:0 0 auto;display:inline-block;line-height:0;animation:lgg 4.5s ease-in-out 1.6s infinite}
+.nav .mono img{height:clamp(32px,4.2vw,48px);width:auto;max-width:none;animation:lgr 1.4s cubic-bezier(.2,.7,.2,1) backwards;transition:transform .4s}
+[dir="rtl"] .nav .mono img{animation-name:lgrr}
+.nav .mono:hover img{transform:scale(1.08)}
+@keyframes lgr{from{clip-path:inset(0 100% 0 0);opacity:.2}to{clip-path:inset(0 0 0 0);opacity:1}}
+@keyframes lgrr{from{clip-path:inset(0 0 0 100%);opacity:.2}to{clip-path:inset(0 0 0 0);opacity:1}}
+@keyframes lgg{0%,100%{filter:drop-shadow(0 0 0 rgba(247,154,45,0))}50%{filter:drop-shadow(0 0 7px rgba(247,154,45,.75))}}
+.nav .gs{display:none}
+@media(max-width:799px){
+body{padding-top:56px}
+.nav .gf{display:none}
+.nav .gs{display:inline}
+header.nav{height:56px}
+.nav .r{display:none}
+.langbtn{margin-inline-start:auto}
+.nav .l>a:after,.nav .ddt:after{bottom:10px}
+.ddp{top:56px}
+}
+@media(max-width:480px){
+.ddp{grid-template-columns:1fr;gap:14px}
+.nav .l>a,.nav .ddt{letter-spacing:.02em;margin-inline-end:10px}
+}
+@media(max-width:380px){
+header.nav{padding:0 6px}
+.nav .l>a,.nav .ddt{letter-spacing:.02em;font-size:9.5px;margin-inline-end:0;padding:0 4px}
+.langbtn{min-width:0;height:30px;padding:0 10px;font-size:12px}
+.nav .mono img{height:30px}
+}
+section[id],footer[id]{scroll-margin-top:76px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px;padding:14px 22px;border-radius:99px;min-height:48px;justify-content:center;cursor:pointer;border:0}
+.btn-orange{background:var(--orange);color:#1a2330}
+.btn-orange:hover{background:var(--orange-2)}
+.btn-outline{border:1.5px solid rgba(255,255,255,.85);color:#fff;background:rgba(0,0,0,.15)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-wa{background:#22c55e;color:#fff}
+/* hero */
+.hero{position:relative;background:var(--navy-3);color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:55% 0;transform-origin:50% 0;opacity:.92;animation:mef 7s ease-in-out infinite}
+@keyframes mef{0%,100%{transform:scale(1.06) translateY(0)}50%{transform:scale(1.06) translateY(-8px)}}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,25,40,.88) 0%,rgba(10,25,40,.55) 52%,rgba(10,25,40,.15) 100%)}
+[dir="rtl"] .hero-shade{background:linear-gradient(-90deg,rgba(10,25,40,.88) 0%,rgba(10,25,40,.55) 52%,rgba(10,25,40,.15) 100%)}
+.hero-inner{position:relative;padding:72px 0 56px;max-width:640px}
+.hero h1{font-size:clamp(52px,9vw,96px);margin:0;color:#fff}
+.hero .role{color:var(--orange);font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:clamp(14px,2vw,19px);margin-top:10px}
+.hero p{font-size:19px;color:#e8eef3;max-width:52ch}
+.badge{display:inline-flex;gap:10px;align-items:center;background:rgba(27,61,90,.72);border:1px solid rgba(255,255,255,.4);padding:9px 18px;border-radius:99px;font-weight:600;font-size:13px;letter-spacing:.04em;margin-top:18px}
+.dot{width:9px;height:9px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 4px rgba(46,204,113,.25);flex:none}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--navy);color:#fff}
+.stat{padding:20px;border-inline-end:1px solid rgba(255,255,255,.12);text-align:center}
+.stat b{font-family:"DM Serif Display",serif;font-size:32px;display:block;color:#fff}
+.stat span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#c7d3de;font-weight:700}
+.stat small{display:block;margin-top:5px;font-size:11px;line-height:1.55;color:#a9bfd1;font-weight:600}
+/* marquee — original: white strip, orange dots, 38s loop, pauses on hover, Arabic row in RTL */
+.marquee{overflow:hidden;border-top:1px solid #d7dee5;border-bottom:1px solid #d7dee5;background:#fff;padding:14px 0;direction:ltr}
+.mqrow{display:block}
+.mqar,[dir="rtl"] .mqen{display:none}
+[dir="rtl"] .mqar{display:block}
+.mqt{display:flex;width:max-content;animation:mqm 38s linear infinite}
+.mqar .mqt{animation-direction:reverse}
+.marquee:hover .mqt{animation-play-state:paused}
+.mqi{white-space:nowrap;padding:0 22px;font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#1b3d5a}
+.mqar .mqi{letter-spacing:0;text-transform:none;font-size:15px}
+.mqd{width:6px;height:6px;border-radius:50%;background:var(--orange);align-self:center;flex:none}
+@keyframes mqm{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){
+.mqt{animation:none}
+}
+/* sections */
+section{padding:72px 0}
+.alt{background:var(--paper-2)}
+.dark{background:var(--navy);color:#fff}
+.dark .muted{color:#c2d0dd}
+.muted{color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+/* case study */
+.case{background:var(--navy);color:#fff;border-radius:24px;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr}
+.case-media{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.case-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.case-media img:first-child{grid-column:1/-1;aspect-ratio:16/8}
+.case-body{padding:34px}
+.chip{display:inline-block;background:var(--orange);color:#1a2330;font-weight:800;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:99px}
+.case-body h3{font-family:"DM Serif Display",serif;font-size:36px;margin:12px 0 8px}
+.case-list{margin:18px 0;padding:0;list-style:none}
+.case-list li{padding:10px 0;border-top:1px solid rgba(255,255,255,.15);display:flex;justify-content:space-between;gap:16px}
+.case-list b{color:var(--orange)}
+/* filters + work */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 20px}
+.fbtn{border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:10px 18px;border-radius:99px;font-weight:700;cursor:pointer;min-height:44px;font-family:inherit}
+.fbtn.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.workgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.workcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:start;padding:0;cursor:pointer;font-family:inherit;color:inherit;width:100%}
+.workcard img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#dfe6ec}
+.workcard .pad{padding:16px 18px 18px}
+.workcard h3{margin:4px 0 6px;font-size:20px}
+.workcard p{margin:0;color:var(--muted);font-size:15px;line-height:1.5}
+.meta{display:flex;justify-content:space-between;gap:10px;margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tag{color:var(--orange-2)}
+/* services */
+.svc{border-top:4px solid var(--orange);padding-top:18px}
+.svc h3{font-family:"DM Serif Display",serif;font-size:28px;margin:0 0 8px}
+.svc ul{margin:12px 0 0;padding-inline-start:18px;color:var(--muted)}
+.svc li{margin:6px 0}
+/* process */
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step b{font-family:"DM Serif Display",serif;font-size:34px;color:var(--orange-2)}
+.step h3{margin:6px 0}
+.step p{margin:0;color:var(--muted);font-size:15px}
+/* timeline */
+.tl{margin-top:30px;border-top:1px solid var(--line)}
+.tlrow{display:grid;grid-template-columns:170px 1fr 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.tlrow b{font-family:"DM Serif Display",serif;font-size:22px;color:var(--navy)}
+/*DARKLOCK*/.tlrow b{color:#fff}
+/* about — mirrors his original site's About section: navy band, photo beside the text, orange label + subtitle, big serif name */
+#about{background:var(--navy);color:#fff;padding:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,60px);align-items:center;padding:clamp(48px,7vw,80px) 0}
+.about-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.ab1{color:var(--orange);font-family:Poppins,"Helvetica Neue",Arial,sans-serif;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(20px,2.6vw,30px);line-height:1.1;margin:0 0 10px}
+.about-name{font-size:clamp(46px,6.5vw,76px);color:#fff;margin:0}
+.subt{color:var(--orange);font-family:Poppins,"Helvetica Neue",Arial,sans-serif;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:clamp(16px,2vw,24px);line-height:1.3;margin:14px 0 26px}
+.about-txt p:not(.ab1):not(.subt){font-size:19px;line-height:1.7;color:#e8eef3;max-width:34em;margin:0 0 26px}
+@media(max-width:900px){
+.about-grid{grid-template-columns:1fr}
+}
+/* contact */
+.brief{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+label{font-weight:700;font-size:14px;display:block;margin:14px 0 6px}
+select,textarea,input{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:var(--paper);color:var(--ink);min-height:48px}
+.contact-cards{display:grid;gap:14px}
+.ccard{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:18px;text-decoration:none}
+.ccard b{display:block;font-size:18px}
+footer{background:#111a24;color:#cbd6df;padding:28px 0;text-align:center;font-size:14px}
+footer a{color:#fff;font-weight:700}
+.wa-float{position:fixed;bottom:18px;inset-inline-end:18px;z-index:60;background:#22c55e;color:#fff;text-decoration:none;font-weight:800;padding:14px 18px;border-radius:99px;box-shadow:0 10px 30px rgba(0,0,0,.25);min-height:48px;display:flex;align-items:center;gap:8px}
+/* project page — full-screen in-site project gallery (a full page, not a popup) */
+dialog{border:0;border-radius:0;padding:0;margin:0;inset:0;width:100%;height:100dvh;max-width:none;max-height:none;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:var(--card)}
+.modal-body{height:100%;overflow:auto}
+.proj-top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#123553;border-bottom:2px solid var(--orange);transition:transform .3s ease;color:#fff;padding:10px clamp(14px,3vw,28px)}
+.proj-top.navhide{transform:translateY(-110%)}
+.proj-top:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--orange);transform:scaleX(var(--p,0));transform-origin:left;pointer-events:none}
+[dir="rtl"] .proj-top:before{transform-origin:right}
+@media(prefers-reduced-motion:reduce){
+.proj-top{transition:none}
+}
+.proj-back{display:inline-flex;align-items:center;gap:8px;background:none;border:1.5px solid rgba(255,255,255,.7);color:#fff;border-radius:99px;padding:9px 18px;min-height:44px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+.proj-back:hover{border-color:var(--orange);color:var(--orange)}
+.proj-top .gal-count{color:#c7d3de}
+.proj-top .gal-x{background:transparent;border-color:rgba(255,255,255,.5);color:#fff}
+.proj-main{max-width:1180px;margin:0 auto;padding:24px clamp(14px,3vw,28px) 40px}
+.gal-count{font-weight:700;font-size:14px;color:var(--muted);white-space:nowrap}
+.gal-x{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;line-height:1;cursor:pointer}
+.gal-x:hover{border-color:var(--navy)}
+.gal-stage{position:relative;margin-top:14px;background:var(--paper-2);border-radius:14px}
+.gal-stage img{border-radius:14px;width:100%;max-height:70vh;object-fit:contain;margin:0 auto}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(18,53,83,.88);color:#fff;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2}
+.gal-nav:hover{background:var(--navy)}
+.gal-prev{inset-inline-start:10px}
+.gal-next{inset-inline-end:10px}
+.gal-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(70px,1fr));gap:8px;margin-top:12px;max-height:216px;overflow:auto;padding:2px}
+.gal-thumbs button{padding:0;border:2px solid transparent;border-radius:10px;overflow:hidden;cursor:pointer;background:var(--paper-2);line-height:0}
+.gal-thumbs button.on{border-color:var(--orange)}
+.gal-thumbs img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.closebtn{width:100%;margin-top:16px}
+/* social icons — same set as his original site's contact section */
+.soc{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.sicon{width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center;transition:background .2s ease,transform .2s ease}
+.sicon:hover{background:var(--orange);color:#1a2330;transform:translateY(-3px)}
+.sicon svg{width:24px;height:24px;display:block}
+.sicon svg path{fill:currentColor}
+.wa-ic{width:20px;height:20px;flex:none}
+.wa-ic path{fill:currentColor}
+.wa-float svg{width:24px;height:24px;flex:none}
+.wa-float svg path{fill:currentColor}
+/* ===== Original motion, restored from the original site ===== */
+main{animation:pgin .65s cubic-bezier(.2,.7,.2,1)}
+@keyframes pgin{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(40px) scale(.98)}to{opacity:1;transform:none}}
+.hero .role{animation:rise 1.1s .25s cubic-bezier(.2,.7,.2,1) both}
+.hero-inner>p{animation:rise 1.1s .4s cubic-bezier(.2,.7,.2,1) both}
+.wr{display:inline-block;opacity:0;translate:0 .45em;animation:xw .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*70ms + 120ms)}
+@keyframes xw{to{opacity:1;translate:0 0}}
+.rgs{position:absolute;inset:0;pointer-events:none;z-index:1}
+.rgs i{position:absolute;border-radius:50%;border:2px solid var(--orange);opacity:.28;animation:rgd 14s ease-in-out infinite}
+.rgs i:nth-child(1){width:120px;height:120px;left:6%;top:14%}
+.rgs i:nth-child(2){width:64px;height:64px;right:9%;top:62%;border-color:#1b3d5a;animation-duration:11s;animation-delay:-4s}
+.rgs i:nth-child(3){width:22px;height:22px;background:var(--orange);border:0;left:44%;top:78%;opacity:.35;animation-duration:9s;animation-delay:-2s}
+@keyframes rgd{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(26px,-22px) scale(1.08)}66%{transform:translate(-18px,16px) scale(.94)}}
+.dot{animation:ap 1.8s ease-in-out infinite}
+@keyframes ap{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.5}}
+.scl{display:flex;justify-content:center;position:absolute;left:0;right:0;bottom:16px;z-index:2;line-height:0}
+.scl b{width:14px;height:14px;border:solid var(--orange);border-width:0 2px 2px 0;transform:rotate(45deg);animation:sb 1.8s ease-in-out infinite}
+@keyframes sb{0%,100%{transform:translateY(0) rotate(45deg);opacity:.5}50%{transform:translateY(10px) rotate(45deg);opacity:1}}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.js .rv.in{opacity:1;transform:none}
+.rule{width:0;transition:width .8s cubic-bezier(.2,.7,.2,1) .25s}
+.rule.on{width:64px}
+.btn-pulse{position:relative;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,background .25s}
+.btn-pulse::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--orange);animation:pr 2.8s ease-out infinite;pointer-events:none}
+.btn-pulse::before{content:"";position:absolute;inset:0;border-radius:inherit;background:rgba(255,255,255,.28);clip-path:polygon(-50% 0,-25% 0,-35% 100%,-60% 100%);pointer-events:none;z-index:1;animation:sh 6s ease-in-out infinite}
+@keyframes pr{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.28,1.6);opacity:0}}
+@keyframes sh{0%,60%{clip-path:polygon(-50% 0,-25% 0,-35% 100%,-60% 100%)}94%,100%{clip-path:polygon(125% 0,150% 0,140% 100%,115% 100%)}}
+.btn-pulse:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 10px 22px rgba(247,154,45,.4)}
+.btn-pulse:hover::after{animation:none;opacity:0}
+.btn-pulse:active{transform:scale(.97)}
+.case-body .btn-pulse::after,.case-body .btn-pulse::before{animation-delay:.9s}
+.brief .btn-pulse::after,.brief .btn-pulse::before{animation-delay:1.4s}
+.pa{display:inline-block;width:1.15em;height:1em;margin-inline-start:10px;vertical-align:-.12em;animation:pn 1.8s ease-in-out infinite;flex:none}
+.pa svg{display:block;width:100%;height:100%}
+@keyframes pn{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+[dir="rtl"] .pa{animation-name:pnr}
+[dir="rtl"] .pa svg{transform:scaleX(-1)}
+@keyframes pnr{0%,100%{transform:translateX(0)}50%{transform:translateX(-5px)}}
+.workcard img{transform:scale(.94);animation:czm 7s ease-in-out infinite}
+.workcard:nth-child(3n+2) img{animation-delay:1.4s}
+.workcard:nth-child(3n) img{animation-delay:2.8s}
+@keyframes czm{0%,100%{transform:scale(.94)}50%{transform:scale(1)}}
+.workcard:hover img{animation:none;transform:scale(1);transition:transform .9s}
+.ccard{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.ccard:hover{transform:translateX(8px)}
+[dir="rtl"] .ccard:hover{transform:translateX(-8px)}
+@media (prefers-reduced-motion: reduce){
+main,.hero .role,.hero-inner>p,.wr,.rgs i,.dot,.scl b,.btn-pulse::after,.btn-pulse::before,.pa,.workcard img,.nav .mono,.nav .mono img,.hero-bg{animation:none!important}
+.wr{opacity:1;translate:none}
+.js .rv{opacity:1;transform:none;transition:none}
+.rule{width:64px;transition:none}
+.btn-pulse{transition:none}
+.btn-pulse:hover,.workcard img{transform:none}
+header.nav{transition:none}
+#sbar{display:none}
+}
+@media(max-width:900px){
+.workgrid,.grid3{grid-template-columns:1fr 1fr}
+.case,.grid2{grid-template-columns:1fr}
+.stats{grid-template-columns:1fr 1fr}
+.tlrow{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+.workgrid,.grid3{grid-template-columns:1fr}
+section{padding:52px 0}
+.hero-inner{padding:52px 0 40px}
+.wa-float{padding:12px;border-radius:50%;width:52px;height:52px;justify-content:center}
+.wa-float span{display:none}
+body{padding-bottom:76px}
+}
+/* ===== Original font roles, restored: Poppins for UI labels, Anton for the Work menu, Cairo for Arabic ===== */
+.btn,.eyebrow,.fbtn,.chip,.meta,.stat span,.wa-float,.badge,.case-list,.filters,header.nav .l>a,header.nav .ddt,header.nav .r,label,.mqi{font-family:Poppins,"Helvetica Neue",Arial,sans-serif}
+.langbtn{font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif}
+h1,h2,.stat b,.case-body h3,.svc h3,.step b,.tlrow b{font-weight:400}
+html[lang="ar"] body,html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,html[lang="ar"] p,html[lang="ar"] span,html[lang="ar"] b,html[lang="ar"] a,html[lang="ar"] button,html[lang="ar"] label,html[lang="ar"] select,html[lang="ar"] textarea,html[lang="ar"] .ddp a{font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif!important;letter-spacing:0!important}
+html[lang="ar"] .ddp a{font-size:19px!important}
+html[lang="ar"] h1,html[lang="ar"] h2{line-height:1.3}
+/* ===== Responsive sizing pass — tuned for every screen size ===== */
+/* no sideways scroll on any screen: decorative overflow (pulse rings, marquee, hero art) is clipped, never scrollable */
+html,body{overflow-x:clip}
+/* very large monitors / TVs: let the layout breathe instead of staying phone-narrow in the middle */
+@media(min-width:1600px){
+.wrap{max-width:1360px}
+.hero h1{font-size:112px}
+.hero-inner{max-width:720px;padding:88px 0 64px}
+section{padding:88px 0}
+.proj-main{max-width:1360px}
+.workgrid,.grid3{gap:24px}
+}
+/* small laptops / large tablets in landscape: slightly tighter rhythm */
+@media(max-width:1100px){
+.hero-inner{padding:60px 0 48px}
+.case-body{padding:28px}
+}
+/* tablets portrait and below: the third service card takes the full row instead of a stranded half */
+@media(max-width:900px){
+.grid3>.svc:last-child{grid-column:1/-1}
+.hero p{font-size:17px}
+}
+/* large phones / small tablets */
+@media(max-width:768px){
+.stat{padding:16px 10px}
+.stat b{font-size:28px}
+.case-media img{aspect-ratio:4/3}
+.case-media img:first-child{aspect-ratio:16/9}
+.gal-stage img{max-height:64vh}
+}
+/* phones */
+@media(max-width:600px){
+h2{font-size:clamp(30px,8.6vw,58px)}
+.case-body{padding:24px 20px}
+.case-body h3{font-size:29px}
+.case-list li{flex-wrap:wrap;row-gap:2px}
+.brief{padding:18px}
+.fbtn{padding:9px 14px;font-size:14px}
+.workcard .pad{padding:14px 16px 16px}
+.workcard h3{font-size:19px}
+.about-txt p:not(.ab1):not(.subt){font-size:17px}
+.svc h3{font-size:25px}
+.step{padding:16px}
+.tlrow{padding:16px 0}
+.gal-thumbs{grid-template-columns:repeat(auto-fill,minmax(58px,1fr));max-height:180px}
+.gal-nav{width:40px;height:40px;font-size:21px}
+.proj-main{padding-top:18px}
+.proj-back{padding:8px 14px;font-size:13px}
+.soc{gap:10px}
+}
+/* small phones */
+@media(max-width:420px){
+.wrap{padding:0 14px}
+.hero h1{font-size:clamp(44px,13.5vw,96px)}
+.hero .role{letter-spacing:.14em}
+.badge{font-size:12px;padding:8px 14px}
+.stat b{font-size:25px}
+.stat span{font-size:11px;letter-spacing:.1em}
+.stat small{font-size:10px}
+.filters{gap:6px}
+.fbtn{padding:8px 12px}
+.sicon{width:46px;height:46px}
+.sicon svg{width:21px;height:21px}
+.gal-count{font-size:13px}
+}
+/* very small phones (Galaxy Fold class, 320px and under) */
+@media(max-width:340px){
+.hero h1{font-size:40px}
+.hero-actions .btn{flex:1 1 100%}
+.btn{padding:13px 16px;font-size:12px}
+.stat{padding:14px 6px}
+.stat b{font-size:22px}
+.ddp a{font-size:17px}
+}
+/* short landscape screens (phones on their side): compress vertical sizing so content fits */
+@media(max-height:500px) and (orientation:landscape){
+.hero-inner{padding:28px 0 36px}
+.hero h1{font-size:clamp(38px,7vw,60px)}
+.gal-stage img{max-height:52vh}
+.gal-thumbs{max-height:120px}
+section{padding:40px 0}
+}
+/* Work dropdown never runs past the bottom of short screens */
+.ddp{max-height:calc(100dvh - 84px);overflow-y:auto}
+/* floating WhatsApp button and page bottom clear the phone's home-bar / notch safe areas */
+.wa-float{bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+@media(max-width:560px){
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+}
+/* Arabic: letters must connect, so no tracking and no uppercase transform, and Arabic-capable font on every label */
+html[lang="ar"] *,html[lang="ar"] *::before,html[lang="ar"] *::after{letter-spacing:0!important;text-transform:none!important;word-spacing:normal!important}
+html[lang="ar"] .btn,html[lang="ar"] .eyebrow,html[lang="ar"] .fbtn,html[lang="ar"] .chip,html[lang="ar"] .tag,html[lang="ar"] .meta,html[lang="ar"] .stat span,html[lang="ar"] .wa-float,html[lang="ar"] .badge,html[lang="ar"] .case-list,html[lang="ar"] .filters,html[lang="ar"] header.nav .l>a,html[lang="ar"] header.nav .ddt,html[lang="ar"] header.nav .r,html[lang="ar"] label,html[lang="ar"] .mqi,html[lang="ar"] .proj-back,html[lang="ar"] .gal-count,html[lang="ar"] .langbtn,html[lang="ar"] .hero .role,html[lang="ar"] .ab1,html[lang="ar"] .subt{font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif!important}
+/* Arabic readable sizes */
+html[lang="ar"] .eyebrow,html[lang="ar"] .btn span,html[lang="ar"] .btn{font-size:15px!important}
+html[lang="ar"] .badge,html[lang="ar"] .badge span,html[lang="ar"] .tag,html[lang="ar"] .meta,html[lang="ar"] .meta span,html[lang="ar"] .fbtn,html[lang="ar"] .stat span{font-size:14px!important}
+html[lang="ar"] .stat small{font-size:13px!important}
+html[lang="ar"] .proj-back span,html[lang="ar"] .closebtn span{font-size:15px!important}
+html[lang="ar"] .l a span,html[lang="ar"] .l .ddt span{font-size:14px!important}
+@media(max-width:600px){
+html[lang="ar"] .l a span,html[lang="ar"] .l .ddt span{font-size:12.5px!important}
+}
+html[lang="ar"] .ddp a span{font-size:14px!important}
+
+/* main project: whole portrait image, no crop */
+.case-main{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center}
+.case-main .case-media{display:block;background:#142e45}
+.case-main .case-media img,.case-main .case-media img:first-child{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;display:block}
+.case-main .case-body .chip{white-space:normal}
+.case-main .case-body h3{font-size:clamp(30px,3.4vw,44px)}
+.case-main .btn-outline{border-color:#fff;color:#fff}
+@media(max-width:900px){.case-main{grid-template-columns:1fr}}
+/* work groups */
+.grp{grid-column:1/-1;margin-top:18px}
+.grp:first-child{margin-top:0}
+.grp h3{font-size:clamp(24px,3vw,32px);margin:0 0 4px;color:var(--navy)}
+/*DARKLOCK*/.grp h3{color:#fff}
+.grp p{margin:0;color:var(--muted);font-size:16px}
+.grp i{display:block;height:3px;width:56px;background:var(--orange);margin-top:12px;border-radius:2px}
+html[lang="ar"] .grp h3,html[lang="ar"] .grp p{letter-spacing:0;text-transform:none}
+</style>
+
+<style id="glassq-css">
+.gq{background:#0f2538;position:relative;overflow:hidden;padding:clamp(56px,9vw,110px) 20px;isolation:isolate}
+.gq i{position:absolute;border-radius:50%;filter:blur(60px);z-index:-1;pointer-events:none}
+.gq i.a{width:340px;height:340px;background:#f79a2d;opacity:.55;left:8%;top:-60px}
+.gq i.b{width:420px;height:420px;background:#2f6f9f;opacity:.6;right:6%;bottom:-120px}
+.gq i.c{width:200px;height:200px;background:#f79a2d;opacity:.35;right:30%;top:10%}
+.gq .card{max-width:820px;margin:0 auto;padding:clamp(28px,5vw,52px) clamp(24px,5vw,56px);border-radius:26px;background:rgba(255,255,255,.10);-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);border:1px solid rgba(255,255,255,.28);box-shadow:0 20px 50px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.35);color:#fff;position:relative}
+.gq .mk{font-family:"DM Serif Display",Georgia,serif;font-size:84px;line-height:.6;color:#f79a2d;display:block;height:40px;margin-bottom:6px}
+.gq p{margin:0;font-family:"DM Serif Display",Georgia,serif;font-size:clamp(24px,3.6vw,38px);line-height:1.35;letter-spacing:-.01em;text-align:left}
+.gq[dir=rtl] p{font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;font-weight:700;line-height:1.7;text-align:right;letter-spacing:0;font-size:clamp(24px,3.6vw,36px)}
+.gq .rl{display:block;width:64px;height:4px;border-radius:99px;background:#f79a2d;margin-top:22px}
+.gq[dir=rtl] .rl{margin-inline-start:auto}
+.gq.gqjs .card{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s ease}
+.gq.gqjs.in .card{opacity:1;transform:none;animation:gqf 7s ease-in-out 1s infinite}
+.gq.gqjs i.a,.gq.gqjs i.b{animation:gqd 14s ease-in-out infinite alternate}
+@keyframes gqf{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes gqd{from{transform:translate(0,0)}to{transform:translate(30px,-20px)}}
+@media (prefers-reduced-motion:reduce){.gq.gqjs .card{opacity:1;transform:none;transition:none;animation:none!important}.gq.gqjs i{animation:none!important}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.gq .card{background:rgba(19,46,70,.88)}}
+</style>
+
+<style id="tick-css">
+.tkbar{display:flex;gap:10px;align-items:center;margin:22px 0 14px;direction:ltr}
+.tkbar button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;min-height:44px;padding:0 18px;font-weight:700;cursor:pointer;font-family:inherit}
+.ticker{overflow:hidden;direction:ltr}
+.ttrack{display:flex;gap:20px;width:max-content;animation:tkm var(--tkd,60s) linear infinite;animation-direction:var(--tkdir,normal)}
+.ticker:hover .ttrack,.ticker:focus-within .ttrack,.ticker.paused .ttrack{animation-play-state:paused}
+@keyframes tkm{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tcard{flex:0 0 auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;padding:0;cursor:pointer;font-family:inherit;color:inherit;display:flex;flex-direction:column;max-width:380px}
+.tcard img{height:250px;width:auto;max-width:380px;object-fit:contain;background:#dfe6ec;display:block}
+.tcard .pad{padding:12px 16px 16px;text-align:start}
+.tcard .pad .tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.tcard .pad h3{margin:4px 0 0;font-size:19px}
+@media (prefers-reduced-motion:reduce){.ttrack{animation:none}.ticker{overflow-x:auto}.ticker .dup{display:none}.tkbar .tkp{display:none}}
+</style></head>
+<body>
+<header class="nav" id="topnav">
+  <nav class="l" aria-label="Main">
+    <a href="#top" class="active" data-spy="top"><span data-en="Home" data-ar="الرئيسية">Home</span></a>
+    <a href="#about" data-spy="about"><span data-en="About" data-ar="عني">About</span></a>
+    <span class="dd" id="workDD">
+      <a class="ddt" href="#work" data-spy="work"><span data-en="Work" data-ar="الشغل">Work</span><span class="car" aria-hidden="true">▾</span></a>
+      <span class="ddp">
+        <a href="#work" data-ddfilter="all"><span data-en="Projects" data-ar="المشاريع">Projects</span></a>
+        <a href="#work" data-ddfilter="icons"><span data-en="Icons" data-ar="الأيقونات">Icons</span></a>
+        <a href="#work" data-ddfilter="mural"><span data-en="Mural" data-ar="الجداريات">Mural</span></a>
+        <a href="#work" data-ddfilter="prints"><span data-en="Prints" data-ar="الطباعة الفنية">Prints</span></a>
+        <a href="#work" data-ddfilter="studies"><span data-en="Studies" data-ar="دراسات">Studies</span></a>
+        <a href="#work" data-ddfilter="exhibitions"><span data-en="Exhibitions" data-ar="المعارض">Exhibitions</span></a>
+        <a href="#work" data-ddfilter="process"><span data-en="Process" data-ar="مراحل العمل">Process</span></a>
+        <a href="#work" data-ddfilter="stages"><span data-en="Stages" data-ar="مراحل الشغل">Stages</span></a>
+      </span>
+    </span>
+    <a href="#contact" data-spy="contact"><span data-en="Contact" data-ar="تواصل">Contact</span></a>
+    <a class="gl" href="https://hany-magdy.github.io/"><span class="gf" data-en="Graphic Design" data-ar="التصميم الجرافيك">Graphic Design</span><span class="gs" data-en="Graphic" data-ar="جرافيك">Graphic</span></a>
+  </nav>
+  <a class="r" href="https://www.behance.net/hanymagdy6" target="_blank" rel="noopener">Behance</a>
+  <button class="langbtn" id="langToggle" type="button" aria-label="Language">عربي</button>
+  <a class="mono" href="#top" aria-label="Hany Magdy — home"><img src="../images/nav-logo-anim.svg" alt="Hany Magdy"></a>
+</header>
+<div id="sbar" aria-hidden="true"></div>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="hero">
+    <img class="hero-bg" src="../images/hero-hany.jpg" alt="Hany Magdy, iconographer" fetchpriority="high">
+    <div class="hero-shade"></div>
+    <div class="rgs" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap"><div class="hero-inner">
+      <h1 aria-label="Hany Magdy"><span class="wr" style="--i:0" aria-hidden="true">Hany</span> <span class="wr" style="--i:1" aria-hidden="true">Magdy</span></h1>
+      <div class="role" data-en="Iconographer · Minya &amp; Cairo" data-ar="رسام أيقونات · المنيا والقاهرة">Iconographer · Minya &amp; Cairo</div>
+      <p data-en="Sacred Byzantine and Coptic icons painted in egg tempera, acrylic and gold leaf, plus classical studies, portraits and printmaking." data-ar="أيقونات بيزنطية وقبطية مقدسة مرسومة بالتمبرا والأكريليك وورق الذهب، إلى جانب دراسات كلاسيكية وبورتريهات وطباعة فنية.">Sacred Byzantine and Coptic icons painted in egg tempera, acrylic and gold leaf, plus classical studies, portraits and printmaking.</p>
+      <div class="hero-actions">
+        <a class="btn btn-orange btn-pulse" href="#work"><span data-en="View the work" data-ar="شاهد الأعمال">View the work</span></a>
+        <a class="btn btn-outline btn-pulse" href="#contact"><span data-en="Contact me" data-ar="تواصل معي">Contact me</span></a>
+      </div>
+      <span class="badge"><span class="dot"></span><span data-en="Available for new projects" data-ar="متاح لمشاريع جديدة">Available for new projects</span></span>
+    </div></div>
+    <div class="scl" aria-hidden="true"><b></b></div>
+  </div>
+<div class="marquee" aria-hidden="true"><div class="mqrow mqen"><div class="mqt" id="mqEn"></div></div><div class="mqrow mqar"><div class="mqt" id="mqAr"></div></div></div>
+
+  <!-- CASE STUDY -->
+  <section id="featured"><div class="wrap">
+    <div class="eyebrow" data-en="Main project" data-ar="المشروع الرئيسي">Main project</div>
+    <h2 data-en="Christ Pantocrator, Apse Mural" data-ar="المسيح ضابط الكل، جدارية الحنية">Christ Pantocrator, Apse Mural</h2>
+    <div class="rule"></div>
+    <div class="case case-main" style="margin-top:28px">
+      <div class="case-media" id="caseMedia" role="button" tabindex="0" aria-label="Open the full mural gallery" style="cursor:pointer">
+        <img src="../images/mural-front.jpg" width="750" height="1000" alt="The finished Christ Pantocrator apse mural with the four living creatures">
+      </div>
+      <div class="case-body">
+        <span class="chip" data-en="Sacred and iconographic work" data-ar="عمل مقدس وأيقوني">Sacred and iconographic work</span>
+        <h3 data-en="From blank wall to finished mural" data-ar="من الحائط الفارغ إلى الجدارية المكتملة">From blank wall to finished mural</h3>
+        <p style="color:#d5e0ea" data-en="Christ Pantocrator painted by hand on the apse wall, with the four living creatures around the gold mandorla. See the face, the clothing, the gold and each creature in large, clear photos." data-ar="المسيح ضابط الكل مرسوم بيدي على جدار الحنية، وحوله الأحياء الأربعة حول الهالة الذهبية. شاهد الوجه والملابس والذهب وكل واحد من الأحياء الأربعة في صور كبيرة وواضحة.">Christ Pantocrator painted by hand on the apse wall, with the four living creatures around the gold mandorla. See the face, the clothing, the gold and each creature in large, clear photos.</p>
+        <ul class="case-list">
+          <li><span data-en="Work dimensions" data-ar="مقاس العمل">Work dimensions</span><b data-en="370 × 350 cm" data-ar="370 × 350 سم">370 × 350 cm</b></li>
+          <li><span data-en="Material" data-ar="الخامات">Material</span><b data-en="Acrylic and gold" data-ar="أكريليك وذهب">Acrylic and gold</b></li>
+          <li><span data-en="Location" data-ar="الموقع">Location</span><b data-en="Archangel Michael Church, Al-Fikriya, Minya" data-ar="كنيسة الملاك ميخائيل الفكرية، المنيا">Archangel Michael Church, Al-Fikriya, Minya</b></li>
+          <li><span data-en="Year" data-ar="السنة">Year</span><b>2026</b></li>
+        </ul>
+        <a class="btn btn-orange btn-pulse" id="caseBtn" href="pantocrator/"><span data-en="View the project" data-ar="شاهد المشروع">View the project</span></a>
+        <a class="btn btn-outline btn-pulse" id="caseGalleryBtn" href="#featured" style="margin-inline-start:10px"><span data-en="Open the gallery" data-ar="افتح المعرض">Open the gallery</span></a>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- WORK -->
+  <section class="alt" id="work"><div class="wrap">
+    <div class="eyebrow" data-en="Selected projects" data-ar="مشاريع مختارة">Selected projects</div>
+    <h2 data-en="Featured work" data-ar="أعمال مختارة">Featured work</h2>
+    <div class="rule"></div>
+    <p class="muted" style="max-width:62ch" data-en="Tap any group to open its full gallery right here. Use the filters to jump to the kind of work you need." data-ar="اضغط على أي مجموعة لتفتح معرضها الكامل هنا. استخدم الفلاتر لتصل إلى نوع العمل الذي تريده.">Tap any group to open its full gallery right here. Use the filters to jump to the kind of work you need.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="fbtn active" data-filter="all" type="button" data-en="All" data-ar="الكل">All</button>
+      <button class="fbtn" data-filter="g:sacred" type="button" data-en="Sacred work" data-ar="أعمال مقدسة">Sacred work</button>
+      <button class="fbtn" data-filter="g:personal" type="button" data-en="Personal work" data-ar="أعمال شخصية">Personal work</button>
+      <button class="fbtn" data-filter="g:studio" type="button" data-en="Studio and process" data-ar="المرسم والمراحل">Studio and process</button>
+      <button class="fbtn" data-filter="icons" type="button" data-en="Icons" data-ar="الأيقونات">Icons</button>
+      <button class="fbtn" data-filter="mural" type="button" data-en="Mural" data-ar="الجداريات">Mural</button>
+      <button class="fbtn" data-filter="studies" type="button" data-en="Studies" data-ar="دراسات">Studies</button>
+      <button class="fbtn" data-filter="prints" type="button" data-en="Prints" data-ar="الطباعة الفنية">Prints</button>
+      <button class="fbtn" data-filter="exhibitions" type="button" data-en="Exhibitions" data-ar="المعارض">Exhibitions</button>
+      <button class="fbtn" data-filter="process" type="button" data-en="Process" data-ar="مراحل العمل">Process</button>
+      <button class="fbtn" data-filter="stages" type="button" data-en="Stages" data-ar="مراحل الشغل">Stages</button>
+    </div>
+    <div class="workgrid" id="workGrid"></div>
+  </div></section>
+
+  <!-- SERVICES -->
+  <section class="dark" id="services"><div class="wrap">
+    <div class="eyebrow" data-en="What I do" data-ar="ماذا أقدّم">What I do</div>
+    <h2 data-en="What I do" data-ar="ماذا أقدّم">What I do</h2>
+    <div class="rule"></div>
+    <div class="grid3">
+      <div class="svc rv"><h3 data-en="Icons" data-ar="الأيقونات">Icons</h3><p class="muted" data-en="Byzantine and Coptic icons in egg tempera, acrylic and gold leaf." data-ar="أيقونات بيزنطية وقبطية بالتمبرا والأكريليك وورق الذهب.">Byzantine and Coptic icons in egg tempera, acrylic and gold leaf.</p></div>
+      <div class="svc rv"><h3 data-en="Studies and portraits" data-ar="دراسات وبورتريهات">Studies and portraits</h3><p class="muted" data-en="Classical studies, charcoal and pencil portraits, mixed media." data-ar="دراسات كلاسيكية وبورتريهات بالفحم والرصاص وخامات مختلطة.">Classical studies, charcoal and pencil portraits, mixed media.</p></div>
+      <div class="svc rv"><h3 data-en="Printmaking" data-ar="الطباعة الفنية">Printmaking</h3><p class="muted" data-en="Relief and intaglio prints that mix sacred symbols with modern composition." data-ar="طباعة بارزة وغائرة تجمع الرموز المقدسة بتكوين حديث.">Relief and intaglio prints that mix sacred symbols with modern composition.</p></div>
+    </div>
+  </div></section>
+
+  <!-- ABOUT — same content and presentation as his original site's About section -->
+  <section id="about"><div class="wrap"><div class="about-grid">
+    <div class="about-txt">
+      <p class="ab1" data-en="About" data-ar="نبذة عني">About</p>
+      <h2 class="about-name">Hany Magdy</h2>
+      <p class="subt" data-en="Iconographer · Minya &amp; Cairo" data-ar="رسام أيقونات · المنيا والقاهرة">Iconographer · Minya &amp; Cairo</p>
+      <p data-en="Hany Magdy is an iconographer based in Minya and Cairo. He paints sacred Byzantine and Coptic icons in egg tempera, acrylic and gold leaf on wooden panels, and studies the Renaissance masters to keep anatomy, light and form honest. He has been painting icons since about 2018." data-ar="أنا هاني مجدي، رسام أيقونات من المنيا والقاهرة. أرسم أيقونات بيزنطية وقبطية مقدسة بالتمبرا والأكريليك وورق الذهب على ألواح خشبية، وأدرس أعمال فناني عصر النهضة لأحافظ على صدق التشريح والضوء والشكل. أرسم الأيقونات منذ حوالي عام 2018.">Hany Magdy is an iconographer based in Minya and Cairo. He paints sacred Byzantine and Coptic icons in egg tempera, acrylic and gold leaf on wooden panels, and studies the Renaissance masters to keep anatomy, light and form honest. He has been painting icons since about 2018.</p>
+      <p data-en="He also works in charcoal, pencil and mixed media portraits, and in relief and intaglio printmaking. He is a Fine Arts graduate of Minia University." data-ar="كما أعمل في بورتريهات الفحم والرصاص والخامات المختلطة، وفي الطباعة الفنية البارزة والغائرة. وأنا خريج كلية الفنون الجميلة بجامعة المنيا.">He also works in charcoal, pencil and mixed media portraits, and in relief and intaglio printmaking. He is a Fine Arts graduate of Minia University.</p>
+      <a class="btn btn-orange btn-pulse" href="#work"><span data-en="View the work" data-ar="شاهد الأعمال">View the work</span></a>
+    </div>
+    <div class="about-photo">
+      <img src="../images/about.jpg" alt="Hany Magdy" loading="lazy">
+    </div>
+  </div></div></section>
+
+  <!-- CONTACT -->
+  <section id="contact"><div class="wrap">
+    <div class="eyebrow" data-en="Get in touch" data-ar="تواصل معي">Get in touch</div>
+    <h2 data-en="Let's talk" data-ar="لنتحدث">Let's talk</h2>
+    <div class="rule"></div>
+    <div class="grid2" style="margin-top:28px">
+      <div class="brief">
+        <h3 style="margin:0;font-family:'DM Serif Display',serif;font-size:26px" data-en="Send a message" data-ar="أرسل رسالة">Send a message</h3>
+        <p class="muted" data-en="Write a few words and send them straight to WhatsApp." data-ar="اكتب بضع كلمات وأرسلها مباشرة على واتساب.">Write a few words and send them straight to WhatsApp.</p>
+        <label for="pdetails" data-en="Tell me a bit more" data-ar="أخبرني بالمزيد">Tell me a bit more</label>
+        <textarea id="pdetails" rows="4"></textarea>
+        <button class="btn btn-wa btn-pulse" id="sendBrief" type="button" style="width:100%;margin-top:16px"><span data-en="Send on WhatsApp" data-ar="أرسل على واتساب">Send on WhatsApp</span></button>
+      </div>
+      <div class="contact-cards">
+        <a class="ccard rv" href="https://wa.me/201274648114" target="_blank" rel="noopener"><span class="muted">WhatsApp</span><b dir="ltr">+20 127 464 8114</b><span class="muted" data-en="Tap to chat" data-ar="اضغط للمحادثة">Tap to chat</span></a>
+        <a class="ccard rv" href="tel:+201274648114"><span class="muted" data-en="Phone" data-ar="الهاتف">Phone</span><b dir="ltr">+20 127 464 8114</b><span class="muted" data-en="Call directly" data-ar="اتصال مباشر">Call directly</span></a>
+        <div class="ccard rv"><span class="muted" data-en="Location" data-ar="الموقع">Location</span><b data-en="Minya &amp; Cairo, Egypt" data-ar="المنيا والقاهرة، مصر">Minya &amp; Cairo, Egypt</b></div>
+        <a class="ccard rv" href="#work"><span class="muted" data-en="Portfolio" data-ar="الأعمال">Portfolio</span><b data-en="All work, on this page" data-ar="كل الأعمال في هذه الصفحة">All work, on this page</b></a>
+      </div>
+    </div>
+    <div style="margin-top:34px">
+      <b style="font-size:19px" data-en="Follow me" data-ar="تابعني">Follow me</b>
+      <div class="soc">
+        <a class="sicon" href="https://wa.me/201274648114?text=Hi%20Hany%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20about%20a%20project." aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        <a class="sicon" href="https://www.facebook.com/share/1AU7Rnoywe/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073C24 5.446 18.627.073 12 .073S0 5.446 0 12.073c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+        <a class="sicon" href="https://www.instagram.com/hany_magdy_graphic_designer" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.4" r="1.6" fill="currentColor" stroke="none"/></svg></a>
+        <a class="sicon" href="https://www.tiktok.com/@hanymagdy83" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+        <a class="sicon" href="https://www.behance.net/hanymagdy6" aria-label="Behance" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988H0V5.021h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zM3 11h3.584c2.508 0 2.906-3-.312-3H3v3zm3.391 3H3v3.016h3.341c3.055 0 2.868-3.016.05-3.016z"/></svg></a>
+        <a class="sicon" href="https://t.me/+201274648114" aria-label="Telegram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Hany Magdy · <span data-en="Iconographer, Minya &amp; Cairo" data-ar="رسام أيقونات، المنيا والقاهرة">Iconographer, Minya &amp; Cairo</span></div></footer>
+<section class="gq" id="glassq" aria-label="Quote" dir="ltr"><i class="a"></i><i class="b"></i><i class="c"></i><figure class="card" style="margin:0"><span class="mk" aria-hidden="true">&ldquo;</span><p id="gqt"></p><span class="rl"></span></figure></section>
+<script>(function(){var Q=[["الأيقونة نافذة صغيرة نطلّ منها على ما هو أكبر منا.", "An icon is a small window onto something greater than ourselves."], ["بالصبر واللون والذهب، يصير الجدار حكاية.", "With patience, colour and gold, a wall becomes a story."], ["كل خط يُرسم بصبر، وكل لون يحمل صلاة.", "Every line is drawn with patience, and every colour carries a prayer."]];var m=location.search.match(/[?&]q=([1-3])/);var i=m?+m[1]-1:0;var s=document.getElementById('glassq'),t=document.getElementById('gqt');
+function ar(){var d=document.documentElement;return d.lang==='ar'||d.dir==='rtl';}
+function f(){var a=ar();t.textContent=(a?'\u00AB':'\u201C')+Q[i][a?0:1]+(a?'\u00BB':'\u201D');s.dir=a?'rtl':'ltr';t.lang=a?'ar':'en';}
+f();s.classList.add('gqjs');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){s.classList.add('in');io.disconnect();}},{threshold:.25});io.observe(s);}else{s.classList.add('in');}new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['lang','dir']});})();</script>
+
+
+<a class="wa-float" href="https://wa.me/201274648114?text=Hi%20Hany%2C%20I%27d%20like%20to%20discuss%20a%20design%20project." target="_blank" rel="noopener" aria-label="Request work on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span data-en="Request work" data-ar="اطلب شغل">Request work</span></a>
+
+<dialog id="projModal" aria-labelledby="mTitle">
+  <div class="modal-body">
+    <div class="proj-top">
+      <button class="proj-back" id="mBack" type="button"><span data-en="← Back to projects" data-ar="رجوع للمشاريع →">← Back to projects</span></button>
+      <span style="display:inline-flex;align-items:center;gap:12px"><span class="gal-count" id="mCount"></span><button class="gal-x" id="mCloseX" type="button" aria-label="Close gallery">×</button></span>
+    </div>
+    <div class="proj-main">
+      <span class="chip" id="mTag"></span>
+      <h3 id="mTitle" style="font-family:'DM Serif Display',serif;font-size:clamp(30px,4.5vw,44px);margin:12px 0 6px"></h3>
+      <p id="mDesc" class="muted" style="margin:0;max-width:70ch"></p>
+      <div class="gal-stage">
+        <img id="mImg" src="../images/mural-front.jpg" alt="Selected project image">
+        <button class="gal-nav gal-prev" id="mPrev" type="button" aria-label="Previous image">‹</button>
+        <button class="gal-nav gal-next" id="mNext" type="button" aria-label="Next image">›</button>
+      </div>
+      <div class="gal-thumbs" id="mThumbs" aria-label="All project images"></div>
+      <p id="mMeta" style="font-weight:700;margin-top:14px"></p>
+      <a class="btn btn-wa btn-pulse" id="mWa" href="#" target="_blank" rel="noopener" style="width:100%"><svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span data-en="Ask for something like this on WhatsApp" data-ar="اطلب حاجة زي دي على واتساب">Ask for something like this on WhatsApp</span></a>
+      <button class="btn btn-navy closebtn" id="closeModal" type="button"><span data-en="Back to projects" data-ar="رجوع للمشاريع">Back to projects</span></button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+var projects=[{"slug": "byzantine", "cat": "icons", "title": "Byzantine Icons", "title_ar": "الأيقونات البيزنطية", "catLabel": "Icons", "catLabel_ar": "أيقونات", "desc": "Egg tempera, acrylic and gold leaf on wooden panels. Each piece reflects the beauty of the eternal divine presence and the comfort of praying creation.", "desc_ar": "تمبرا البيض والأكريليك وورق الذهب على ألواح خشبية. كل عمل يعكس جمال الحضور الإلهي الأزلي وسكينة الخليقة المصلّية.", "cpos": "50% 38%", "gal": ["../images/about.jpg", "../images/cover-byzantine.jpg", "../images/pg03.jpg", "../images/pg04.jpg", "../images/pg05.jpg", "../images/pg06.jpg", "../images/pg07.jpg", "../images/pg08.jpg", "../images/pg09.jpg", "../images/pg10.jpg", "../images/pg11.jpg", "../images/pg12.jpg", "../images/pg13.jpg", "../images/gs1.jpg", "../images/gs2.jpg", "../images/gs3.jpg", "../images/gs5.jpg", "../images/gs4.jpg", "../images/pant-1.jpg", "../images/pant-2.jpg", "../images/annunciation.jpg", "../images/last-supper.jpg", "../images/resurrection.jpg", "../images/st-anthony.jpg", "../images/virgin-gold.jpg", "../images/matta-2.jpg", "../images/pr-fin1.jpg", "../images/saint-anthony.jpg"]}, {"slug": "coptic", "cat": "icons", "title": "Coptic Art", "title_ar": "الفن القبطي", "catLabel": "Icons", "catLabel_ar": "أيقونات", "desc": "Inspired by the ancient Egyptian Christian heritage. These icons merge symbolic simplicity with deep theology.", "desc_ar": "مستوحاة من التراث المسيحي المصري القديم. تجمع هذه الأيقونات بين بساطة الرمز وعمق اللاهوت.", "gal": ["../images/cover-mural-face.jpg", "../images/pg15.jpg", "../images/pg16.jpg", "../images/pg17.jpg", "../images/pg18.jpg", "../images/pg19.jpg", "../images/pg20.jpg", "../images/pg21.jpg", "../images/pg22.jpg", "../images/pg23.jpg", "../images/pg24.jpg", "../images/gs-coptic.jpg"], "cpos": "50% 22%"}, {"slug": "mural", "cat": "mural", "title": "Mural", "title_ar": "الجداريات", "catLabel": "Mural", "catLabel_ar": "جدارية", "desc": "The full story of the mural, from the blank wall to the gold.", "desc_ar": "قصة الجدارية كاملة، من الحائط الفارغ إلى الذهب.", "cpos": "50% 60%", "gal": ["../images/brushes.jpg", "../images/cover-mural-face.jpg", "../images/cover-mural.jpg", "../images/mural-front.jpg", "../images/mp-01.jpg", "../images/mp-02.jpg", "../images/mp-03.jpg", "../images/mp-04.jpg", "../images/mp-05.jpg", "../images/mp-06.jpg", "../images/mp-07.jpg", "../images/mp-08.jpg", "../images/mp-09.jpg", "../images/mp-10.jpg", "../images/mp-11.jpg", "../images/mp-12.jpg", "../images/mp-13.jpg", "../images/mp-14.jpg", "../images/mp-15.jpg", "../images/mp-16.jpg", "../images/mp-17.jpg", "../images/mp-18.jpg", "../images/mp-19.jpg", "../images/mp-20.jpg", "../images/mp-21.jpg", "../images/mp-22.jpg", "../images/mp-23.jpg", "../images/mp-24.jpg", "../images/mp-25.jpg", "../images/mp-26.jpg", "../images/mp-27.jpg", "../images/mp-28.jpg", "../images/mp-29.jpg", "../images/mp-30.jpg", "../images/work-on-wall.jpg", "../images/hf-mural.jpg", "../images/pm-1.jpg", "../images/pm-2.jpg", "../images/pm-3.jpg", "../images/pm-4.jpg", "../images/pant-christ-front.jpg", "../images/pant-christ-below.jpg", "../images/pant-gold-detail.jpg", "../images/pant-face-zoom2.jpg", "../images/pant-man-face.jpg", "../images/pant-man-ihc.jpg", "../images/pant-lion.jpg", "../images/pant-ox.jpg", "../images/pant-eagle.jpg", "../images/hero-pant.jpg"]}, {"slug": "classical", "cat": "studies", "title": "Classical Studies", "title_ar": "دراسات كلاسيكية", "catLabel": "Studies", "catLabel_ar": "دراسات", "desc": "Studies and paintings inspired by Renaissance masters, focusing on anatomy, light and form.", "desc_ar": "دراسات ولوحات مستوحاة من فناني عصر النهضة، مع التركيز على التشريح والضوء والشكل.", "gal": ["../images/cover-classical.jpg", "../images/pg26.jpg", "../images/pg28.jpg", "../images/pg30.jpg", "../images/pg32.jpg", "../images/pg34.jpg", "../images/pg36.jpg", "../images/pg37.jpg", "../images/pg39.jpg", "../images/pg67.jpg", "../images/study-drapery.jpg", "../images/study-still.jpg", "../images/pg41.jpg", "../images/pg42.jpg", "../images/pg43.jpg", "../images/pg44.jpg", "../images/pg46.jpg", "../images/pg48.jpg", "../images/pencil-priest.jpg", "../images/pencil-bearded.jpg", "../images/oil-reader.jpg", "../images/oil-pope.jpg", "../images/oil-thorns.jpg", "../images/oil-monk.jpg", "../images/pg-framed.jpg", "../images/pg72-portrait.jpg", "../images/pg76.jpg", "../images/pg80.jpg", "../images/pg84.jpg", "../images/port.jpg", "../images/ls-detail-1.jpg", "../images/ls-detail-2.jpg", "../images/ls-detail-3.jpg", "../images/ls-detail-4.jpg", "../images/ls-detail-5.jpg", "../images/ls-full-1.jpg", "../images/ls-full-2.jpg", "../images/ls-wall.jpg"], "cpos": "50% 40%"}, {"slug": "printmaking", "cat": "prints", "title": "Printmaking", "title_ar": "الطباعة الفنية", "catLabel": "Prints", "catLabel_ar": "طباعة", "desc": "Relief and intaglio printing, combining sacred symbols with modern composition.", "desc_ar": "طباعة بارزة وغائرة تجمع الرموز المقدسة بتكوين حديث.", "gal": ["../images/print-street-hammer.jpg", "../images/pg51.jpg", "../images/pg53.jpg", "../images/pg55.jpg", "../images/pg58.jpg", "../images/print-salah.jpg", "../images/print-calligraphy.jpg", "../images/print-dragons.jpg", "../images/print-abstract.jpg", "../images/lino-1.jpg", "../images/lino-2.jpg", "../images/lino-3.jpg", "../images/lino-4.jpg", "../images/litho-doves.jpg"], "cfit": true}, {"slug": "chaplin", "cat": "chaplin", "title": "Charlie Chaplin Brick Mural", "title_ar": "جدارية تشارلي شابلن على الطوب", "catLabel": "Mural", "catLabel_ar": "جدارية", "desc": "Charlie Chaplin painted on a brick wall, from the work in progress to the finished wall.", "desc_ar": "تشارلي شابلن مرسوم على حائط من الطوب، من أثناء العمل إلى الحائط النهائي.", "cpos": "50% 60%", "gal": ["../images/chaplin-4.jpg", "../images/chaplin-1.jpg", "../images/chaplin-3.jpg", "../images/mural-chaplin.jpg", "../images/chaplin-2.jpg"]}, {"slug": "exhibitions", "cat": "exhibitions", "title": "Exhibitions", "title_ar": "المعارض", "catLabel": "Exhibitions", "catLabel_ar": "معارض", "desc": "Exhibitions, workshops and studio moments.", "desc_ar": "معارض وورش ولحظات من المرسم.", "gal": ["../images/exh-woodblock-six.jpg", "../images/pg63.jpg", "../images/pg65.jpg", "../images/pg69.jpg", "../images/exh-litho.jpg", "../images/exh-wall.jpg", "../images/exh-gallery.jpg", "../images/studio-press.jpg", "../images/pg-exh-1.jpg", "../images/pg-exh-2.jpg", "../images/pg-exh-3.jpg"], "cfit": true}, {"slug": "process", "cat": "process", "title": "Process", "title_ar": "مراحل العمل", "catLabel": "Process", "catLabel_ar": "مراحل العمل", "desc": "Icons and portraits painted at the desk, from the first lines to the finished work.", "desc_ar": "أيقونات وبورتريهات أرسمها على المكتب، من الخطوط الأولى للشغل النهائي.", "gal": ["../images/hf-desk.jpg", "../images/brushes.jpg", "../images/pr9.jpg", "../images/pr-hand.jpg", "../images/pr1.jpg", "../images/pr2.jpg", "../images/pr3.jpg", "../images/pr4.jpg", "../images/pr5.jpg", "../images/pr-matta.jpg", "../images/pr6.jpg", "../images/pr7.jpg", "../images/pr8.jpg", "../images/pr10.jpg", "../images/pr-res.jpg", "../images/pr-virgin.jpg", "../images/pr-pencil.jpg", "../images/pr-supper.jpg", "../images/pr-studio.jpg", "../images/pr-gs.jpg", "../images/pr-res2.jpg", "../images/pr-res3.jpg", "../images/pr-res4.jpg", "../images/pr-res5.jpg", "../images/pr-res6.jpg", "../images/pr-res7.jpg", "../images/pr-arch1.jpg", "../images/pr-arch2.jpg", "../images/pr-arch3.jpg", "../images/pr-arch4.jpg", "../images/pr-arch5.jpg", "../images/pr-arch6.jpg", "../images/pr-pant1.jpg", "../images/pr-pant2.jpg", "../images/pr-pant3.jpg", "../images/pr-pant4.jpg", "../images/pr-pant5.jpg", "../images/pr-pant6.jpg", "../images/pr-pant7.jpg", "../images/pr-pant8.jpg", "../images/pr-pant9.jpg", "../images/pr-pant10.jpg", "../images/pr-pant11.jpg", "../images/pr-pencil2.jpg", "../images/pr-pencil3.jpg", "../images/pr-studio2.jpg", "../images/pr-ang1.jpg", "../images/pr-ang2.jpg", "../images/pr-ang3.jpg", "../images/pr-ang4.jpg", "../images/pantocrator-under-1.jpg", "../images/pantocrator-under-2.jpg"], "cpos": "50% 30%"}, {"slug": "stages", "cat": "stages", "title": "Work in Stages", "title_ar": "مراحل الشغل", "catLabel": "Work in Stages", "catLabel_ar": "مراحل الشغل", "desc": "Icons and portraits, step by step.", "desc_ar": "أيقونات وبورتريهات، خطوة خطوة.", "gal": ["../images/stage-charcoal-portrait.jpg", "../images/stage-red-shirt.jpg", "../images/ws-angel-1.jpg", "../images/ws-angel-2.jpg", "../images/ws-angel-3.jpg", "../images/ws-angel-4.jpg", "../images/ws-child-1.jpg", "../images/ws-child-2.jpg", "../images/ws-clocks-1.jpg", "../images/ws-clocks-2.jpg", "../images/ws-clocks-3.jpg", "../images/ws-clocks-4.jpg", "../images/ws-clocks-5.jpg", "../images/ws-clocks-6.jpg", "../images/ws-clocks-7.jpg", "../images/ws-res-1.jpg", "../images/ws-res-2.jpg", "../images/ws-suit-1.jpg", "../images/ws-suit-2.jpg", "../images/ws-suit-3.jpg", "../images/ws-suit-4.jpg", "../images/ws-suit-5.jpg", "../images/stage-desk-painting.jpg", "../images/stage-hand-icon.jpg"]}];
+function galList(p){
+  if(p.gal) return p.gal;
+  var a=[]; for(var i=0;i<p.count;i++){ a.push('../images/b-'+p.pre+'-'+(i<10?'0':'')+i+'.jpg'); } return a;
+}
+function coverOf(p){ return galList(p)[0]; }
+var isAr=function(){return document.documentElement.lang==='ar';};function L(p,k){return (isAr()&&p[k+'_ar'])||p[k];}
+var curFilter='all';
+var grid=document.getElementById('workGrid');
+var GROUPS={
+ sacred:{t:'Sacred and iconographic work',t_ar:'أعمال مقدسة وأيقونية',d:'Byzantine and Coptic icons and the church mural, painted in the sacred tradition.',d_ar:'أيقونات بيزنطية وقبطية وجدارية الكنيسة، مرسومة على التقليد المقدس.',l:'Sacred work',l_ar:'عمل مقدس'},
+ personal:{t:'Personal artistic work and studies',t_ar:'أعمال فنية شخصية ودراسات',d:'My own artistic practice: classical studies and experiments in printmaking.',d_ar:'ممارستي الفنية الشخصية: دراسات كلاسيكية وتجارب في الطباعة الفنية.',l:'Personal work',l_ar:'عمل شخصي'},
+ studio:{t:'Studio, exhibitions and process',t_ar:'المرسم والمعارض ومراحل العمل',d:'How the work is made, and where it has been shown.',d_ar:'كيف تُنجز الأعمال، وأين عُرضت.',l:'Studio and process',l_ar:'المرسم والمراحل'}
+};
+var GOF={byzantine:'sacred',coptic:'sacred',mural:'sacred',classical:'personal',printmaking:'personal',chaplin:'personal',exhibitions:'studio',process:'studio',stages:'studio'};
+function render(filter){
+  curFilter=filter;grid.innerHTML='';
+  var lastG=null;
+  projects.filter(function(p){var g=GOF[p.slug];return filter==='all'||p.cat===filter||filter==='g:'+g;}).forEach(function(p){
+    var gk=GOF[p.slug],G=GROUPS[gk];
+    if(gk!==lastG){lastG=gk;var h=document.createElement('div');h.className='grp';h.innerHTML='<h3>'+(isAr()?G.t_ar:G.t)+'</h3><p>'+(isAr()?G.d_ar:G.d)+'</p><i></i>';grid.appendChild(h);}
+    var b=document.createElement('button'); b.type='button'; b.className='workcard';
+    b.innerHTML='<img loading="lazy" src="'+coverOf(p)+'"'+(p.cpos?' style="object-position:'+p.cpos+'"':(p.cfit?' style="object-fit:contain;background:#b9c9e6"':''))+' alt="'+L(p,'title')+' — '+L(p,'catLabel')+'"><div class="pad"><span class="tag">'+L(p,'catLabel')+'</span><h3>'+L(p,'title')+'</h3><p>'+L(p,'desc')+'</p><div class="meta"><span>'+galList(p).length+(isAr()?' صورة':' images')+'</span><span>'+(isAr()?'هاني مجدي':'Hany Magdy')+'</span></div></div>';
+    b.addEventListener('click',function(){openProject(p);});
+    grid.appendChild(b);
+  });
+  if(!grid.children.length){grid.innerHTML='<p class="muted">No projects in this filter yet.</p>';}
+}
+render('all');
+document.querySelectorAll('.fbtn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('active');});
+    btn.classList.add('active'); render(btn.getAttribute('data-filter'));
+  });
+});
+var modal=document.getElementById('projModal');
+var curProj=null,curIdx=0;
+function showImg(i){
+  if(!curProj) return;
+  var g=galList(curProj);
+  curIdx=((i%g.length)+g.length)%g.length;
+  var img=document.getElementById('mImg');
+  img.src=g[curIdx];
+  img.alt=curProj.title+' — image '+(curIdx+1)+' of '+g.length;
+  document.getElementById('mCount').textContent=(curIdx+1)+' / '+g.length;
+  var thumbs=document.getElementById('mThumbs').children;
+  for(var k=0;k<thumbs.length;k++){ thumbs[k].classList.toggle('on',k===curIdx); }
+  if(thumbs[curIdx]&&thumbs[curIdx].scrollIntoView){ thumbs[curIdx].scrollIntoView({block:'nearest',inline:'nearest'}); }
+  var nxt=new Image(); nxt.src=g[(curIdx+1)%g.length];
+}
+function openProject(p){
+  curProj=p;
+  var g=galList(p);
+  document.getElementById('mTag').textContent=L(p,'catLabel');
+  document.getElementById('mTitle').textContent=L(p,'title');
+  document.getElementById('mDesc').textContent=L(p,'desc');
+  document.getElementById('mMeta').textContent=g.length+(isAr()?' صورة · الفنان: هاني مجدي':' images · Artist: Hany Magdy');
+  document.getElementById('mWa').href='https://wa.me/201274648114?text='+encodeURIComponent('Hi Hany, I saw "'+p.title+'" in your portfolio and I would like to talk about it.');
+  var tw=document.getElementById('mThumbs'); tw.innerHTML='';
+  g.forEach(function(src,i){
+    var tb=document.createElement('button'); tb.type='button';
+    tb.setAttribute('aria-label','View image '+(i+1));
+    tb.innerHTML='<img loading="lazy" src="'+src+'" alt="">';
+    tb.addEventListener('click',function(){showImg(i);});
+    tw.appendChild(tb);
+  });
+  var multi=g.length>1;
+  document.getElementById('mPrev').style.display=multi?'flex':'none';
+  document.getElementById('mNext').style.display=multi?'flex':'none';
+  tw.style.display=multi?'grid':'none';
+  showImg(0);
+  if(modal.showModal&&!modal.open) modal.showModal();
+}
+function openBySlug(slug){
+  for(var i=0;i<projects.length;i++){ if(projects[i].slug===slug){ openProject(projects[i]); return; } }
+}
+document.getElementById('mPrev').addEventListener('click',function(){showImg(curIdx-1);});
+document.getElementById('mNext').addEventListener('click',function(){showImg(curIdx+1);});
+document.addEventListener('keydown',function(e){
+  if(!modal.open) return;
+  if(e.key==='ArrowRight') showImg(curIdx+1);
+  if(e.key==='ArrowLeft') showImg(curIdx-1);
+});
+document.getElementById('closeModal').addEventListener('click',function(){modal.close();});
+document.getElementById('mBack').addEventListener('click',function(){modal.close();});
+document.getElementById('mCloseX').addEventListener('click',function(){modal.close();});
+modal.addEventListener('click',function(e){if(e.target===modal) modal.close();});
+var caseBtn=document.getElementById('caseGalleryBtn');
+if(caseBtn) caseBtn.addEventListener('click',function(){openBySlug('mural');});
+var caseMedia=document.getElementById('caseMedia');
+if(caseMedia){
+  caseMedia.addEventListener('click',function(){openBySlug('mural');});
+  var cb=document.getElementById('caseBtn');if(cb)cb.addEventListener('click',function(){cb.setAttribute('href','pantocrator/'+(isAr()?'?lang=ar':''));});
+  caseMedia.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openBySlug('mural');}});
+}
+document.getElementById('sendBrief').addEventListener('click',function(){
+  var t='';
+  var d=document.getElementById('pdetails').value.trim();
+  var msg='Hi Hany, I would like to discuss a project.'+(d?'\nDetails: '+d:'');
+  window.open('https://wa.me/201274648114?text='+encodeURIComponent(msg),'_blank');
+});
+// marquee — original: separate EN / AR rows, orange dot separators, track duplicated for the loop
+var wordsEn=['Byzantine icons','Coptic icons','Egg tempera','Acrylic','Gold leaf','Portraits','Printmaking','Minya & Cairo'];
+var wordsAr=['أيقونات بيزنطية','أيقونات قبطية','تمبرا البيض','أكريليك','ورق الذهب','بورتريه','طباعة فنية','المنيا والقاهرة'];
+function mqFill(id,words){
+  var seq=words.map(function(w){return '<span class="mqi">'+w+'</span><i class="mqd"></i>';}).join('');
+  document.getElementById(id).innerHTML=seq+seq;
+}
+mqFill('mqEn',wordsEn); mqFill('mqAr',wordsAr);
+// animated arrow on pulsing buttons (original .pa)
+function addArrows(){
+  document.querySelectorAll('.btn-pulse').forEach(function(a){
+    if(a.querySelector('.pa')) return;
+    var i=document.createElement('i'); i.className='pa'; i.setAttribute('aria-hidden','true');
+    i.innerHTML='<svg viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h15M11 2l6 6-6 6"/></svg>';
+    a.appendChild(i);
+  });
+}
+addArrows();
+// language toggle
+var ar=false;
+document.getElementById('langToggle').addEventListener('click',function(){
+  ar=!ar;
+  document.documentElement.lang=ar?'ar':'en';
+  document.documentElement.dir=ar?'rtl':'ltr';
+  this.textContent=ar?'EN':'عربي';
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    el.textContent=ar?el.getAttribute('data-ar'):el.getAttribute('data-en');
+  });
+  addArrows();
+});
+// project view header moves like the Home header: hides while scrolling, returns when it stops, orange progress bar
+(function(){
+  var mb=document.querySelector('.modal-body'),pt=document.querySelector('.proj-top');
+  if(!mb||!pt)return;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,pt2;
+  mb.addEventListener('scroll',function(){
+    var m=mb.scrollHeight-mb.clientHeight;
+    pt.style.setProperty('--p',(m>0?Math.min(1,Math.max(0,mb.scrollTop/m)):0).toFixed(4));
+    if(reduce)return;
+    pt.classList.add('navhide');clearTimeout(pt2);
+    pt2=setTimeout(function(){pt.classList.remove('navhide');},250);
+  },{passive:true});
+})();
+// ===== Original motion, restored =====
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav=document.getElementById('topnav');
+  // header hides while scrolling and returns when scrolling stops (original)
+  if(nav&&!reduce){
+    var nt;
+    window.addEventListener('scroll',function(){
+      nav.classList.add('navhide'); clearTimeout(nt);
+      nt=setTimeout(function(){nav.classList.remove('navhide');},250);
+    },{passive:true});
+  }
+  // orange scroll-progress bar at the very top (original #sbar)
+  var bar=document.getElementById('sbar'),tk=false;
+  function pg(){
+    tk=false; var h=document.documentElement,m=h.scrollHeight-window.innerHeight;
+    bar.style.transform='scaleX('+(m>0?Math.min(1,Math.max(0,window.scrollY/m)):0).toFixed(4)+')';
+  }
+  if(bar&&!reduce){
+    window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(pg);}},{passive:true});
+    pg();
+  }
+  // scroll reveal with per-group stagger (original .rv: 0.9s, (i % 4) * 180ms)
+  var sel='.svc,.step,.tlrow,.ccard,#about .about-grid>div,section .eyebrow,section h2,.stats';
+  var io=null;
+  if(!reduce&&'IntersectionObserver' in window){
+    io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -6% 0px'});
+  }
+  var groups=new Map();
+  document.querySelectorAll(sel).forEach(function(el){
+    if(!el.classList.contains('rv')) el.classList.add('rv');
+    var p=el.parentElement,i=groups.get(p)||0; groups.set(p,i+1);
+    el.style.setProperty('--d',((i%4)*180)+'ms');
+    if(io) io.observe(el); else el.classList.add('in');
+  });
+  // safety sweep (original): nothing stays hidden if the observer misses it
+  function sweep(){
+    document.querySelectorAll('.rv:not(.in)').forEach(function(el){
+      var r=el.getBoundingClientRect();
+      if(r.height>0&&r.top<window.innerHeight*0.92) el.classList.add('in');
+    });
+  }
+  window.addEventListener('load',sweep);
+  setTimeout(sweep,400);
+  // keep sweeping on scroll and resize too, so a reveal can never be missed on any screen
+  var swT=false;
+  window.addEventListener('scroll',function(){if(!swT){swT=true;requestAnimationFrame(function(){swT=false;sweep();});}},{passive:true});
+  window.addEventListener('resize',sweep);
+  // orange rule grows in under each heading (original .hl)
+  var rules=document.querySelectorAll('.rule');
+  if(!reduce&&'IntersectionObserver' in window){
+    var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');rio.unobserve(e.target);}});},{threshold:0.3});
+    rules.forEach(function(r){rio.observe(r);});
+  } else { rules.forEach(function(r){r.classList.add('on');}); }
+  // stats count up when they appear (original)
+  var nums=[];
+  document.querySelectorAll('.stat b').forEach(function(b){
+    var mm=/^(\d+)(\+?)$/.exec(b.textContent.trim());
+    if(mm){b.setAttribute('data-cnt',mm[1]);b.setAttribute('data-suf',mm[2]);nums.push(b);}
+  });
+  function count(t){
+    var n=+t.getAttribute('data-cnt'),s=t.getAttribute('data-suf')||'',st=null;
+    function f(ts){ if(st===null)st=ts; var p=Math.min(1,(ts-st)/2800),e=1-Math.pow(1-p,4); t.textContent=Math.round(n*e)+(p>=1?s:''); if(p<1) requestAnimationFrame(f); }
+    requestAnimationFrame(f);
+  }
+  if(nums.length&&!reduce&&'IntersectionObserver' in window){
+    var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){count(e.target);cio.unobserve(e.target);}});},{threshold:0.3});
+    nums.forEach(function(b){b.textContent='0';cio.observe(b);});
+  }
+  // Work dropdown: hover intent on desktop, tap toggles on touch, items apply the work filters
+  var dd=document.getElementById('workDD');
+  if(dd){
+    var hovT,ddt=dd.querySelector('.ddt');
+    var lastPt='mouse';
+    dd.addEventListener('pointerdown',function(e){lastPt=e.pointerType||'mouse';},true);
+    function setOpen(v){dd.classList.toggle('open',v);if(!v)dd.classList.remove('hov');ddt.setAttribute('aria-expanded',v?'true':'false');}
+    ddt.setAttribute('aria-haspopup','true');ddt.setAttribute('aria-expanded','false');
+    dd.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){clearTimeout(hovT);dd.classList.add('hov');}});
+    dd.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'){hovT=setTimeout(function(){dd.classList.remove('hov');},250);}});
+    ddt.addEventListener('click',function(e){
+      if(lastPt==='mouse'){ setOpen(false); return; } // desktop: a click on Work goes to the Work section, the menu opens on hover
+      e.preventDefault(); setOpen(!dd.classList.contains('open')); // touch: first tap opens the menu
+    });
+    dd.querySelectorAll('.ddp a').forEach(function(a){
+      a.addEventListener('click',function(){
+        setOpen(false);
+        var btn=document.querySelector('.fbtn[data-filter="'+a.getAttribute('data-ddfilter')+'"]');
+        if(btn) btn.click();
+      });
+    });
+    document.addEventListener('click',function(e){ if(!dd.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&(dd.classList.contains('open')||dd.classList.contains('hov'))){ setOpen(false); ddt.focus(); } });
+    dd.addEventListener('focusin',function(){dd.classList.add('hov');});
+    dd.addEventListener('focusout',function(e){ if(!dd.contains(e.relatedTarget)) dd.classList.remove('hov'); });
+  }
+  // scroll spy: orange underline follows the section in view
+  var spyLinks=document.querySelectorAll('[data-spy]');
+  var spySecs=[['top',document.getElementById('top')],['about',document.getElementById('about')],['work',document.getElementById('work')],['contact',document.getElementById('contact')]];
+  function spy(){
+    var cur='top';
+    var best=-1e9; spySecs.forEach(function(pair){ if(!pair[1]) return; var tp=pair[1].getBoundingClientRect().top; if(tp<=window.innerHeight*0.4 && tp>best){ best=tp; cur=pair[0]; } });
+    spyLinks.forEach(function(a){ a.classList.toggle('active',a.getAttribute('data-spy')===cur); });
+  }
+  var sk=false;
+  window.addEventListener('scroll',function(){if(!sk){sk=true;requestAnimationFrame(function(){sk=false;spy();});}},{passive:true});
+  spy();
+})();
+</script>
+<script>
+(function(){var role=document.querySelector(".nothing");var w=document.querySelectorAll('.hero h1 .wr');function f(){var a=document.documentElement.lang==='ar';if(w.length===2){w[0].textContent=a?'هاني':'Hany';w[1].textContent=a?'مجدي':'Magdy';}var n=document.querySelector('.about-name');if(n)n.textContent=a?'هاني مجدي':'Hany Magdy';}
+new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();
+new MutationObserver(function(){render(curFilter);}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+if(/[?&]lang=ar/.test(location.search))document.getElementById('langToggle').click();
+</script>
+
+
+<script id="tick-js">
+(function(){
+var dirRev=false,paused=false,tm;
+var bar=document.createElement('div');bar.className='tkbar';
+bar.innerHTML='<button type="button" class="tkd" aria-label="Change direction">\u21C4</button><button type="button" class="tkp" aria-label="Pause or play">\u23EF</button>';
+grid.parentNode.insertBefore(bar,grid);
+function setDir(){grid.style.setProperty('--tkdir',dirRev?'reverse':'normal');}
+bar.querySelector('.tkd').addEventListener('click',function(){dirRev=!dirRev;setDir();});
+bar.querySelector('.tkp').addEventListener('click',function(){paused=!paused;grid.classList.toggle('paused',paused);});
+grid.addEventListener('touchstart',function(){clearTimeout(tm);grid.classList.add('paused');},{passive:true});
+grid.addEventListener('touchend',function(){clearTimeout(tm);tm=setTimeout(function(){if(!paused)grid.classList.remove('paused');},1800);},{passive:true});
+render=function(filter){
+  curFilter=filter;grid.innerHTML='';grid.className='ticker';setDir();
+  var tr=document.createElement('div');tr.className='ttrack';
+  var list=projects.filter(function(p){var g=GOF[p.slug];return filter==='all'||p.cat===filter||filter==='g:'+g;});
+  if(!list.length){grid.className='';grid.innerHTML='<p class="muted">No projects in this filter yet.</p>';return;}
+  [0,1].forEach(function(copy){
+    list.forEach(function(p){
+      var b=document.createElement('button');b.type='button';b.className='tcard'+(copy?' dup':'');
+      if(copy){b.tabIndex=-1;b.setAttribute('aria-hidden','true');}
+      b.innerHTML='<img loading="lazy" src="'+coverOf(p)+'" alt="'+(copy?'':L(p,'title')+' \u2014 '+L(p,'catLabel'))+'"><div class="pad" dir="'+(isAr()?'rtl':'ltr')+'"><span class="tag">'+L(p,'catLabel')+'</span><h3>'+L(p,'title')+'</h3></div>';
+      b.addEventListener('click',function(){openProject(p);});
+      tr.appendChild(b);
+    });
+  });
+  grid.appendChild(tr);
+  var w=0;function calc(){w=tr.scrollWidth/2;tr.style.setProperty('--tkd',Math.max(30,Math.round(w/45))+'s');}
+  calc();tr.querySelectorAll('img').forEach(function(im){im.addEventListener('load',calc);});
+};
+render(curFilter);
+})();
+</script>
+</body>
+</html>
