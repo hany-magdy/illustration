@@ -463,7 +463,7 @@ html[lang="ar"] .grp h3,html[lang="ar"] .grp p{letter-spacing:0;text-transform:n
 .nav .l>a>span[data-en]:not(.gf),.nav .ddt>span[data-en]:not(.gf){position:relative;display:inline-block}
 .nav .l>a>span[data-en]:not(.gf):after,.nav .ddt>span[data-en]:not(.gf):after{content:"";position:absolute;left:-1px;right:-1px;top:calc(50% + 5px);height:2px;border-radius:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .2s ease-out}
 [dir="rtl"] .nav .l>a>span[data-en]:not(.gf):after,[dir="rtl"] .nav .ddt>span[data-en]:not(.gf):after{transform-origin:right}
-.nav .l>a:hover>span[data-en]:not(.gf):after,.dd.hov .ddt>span[data-en]:not(.gf):after,.dd.open .ddt>span[data-en]:not(.gf):after,.nav .l>a.active>span[data-en]:not(.gf):after{transform:scaleX(1)}
+.nav .l>a:hover>span[data-en]:not(.gf):after,.dd.hov .ddt>span[data-en]:not(.gf):after,.dd.open .ddt>span[data-en]:not(.gf):after,.nav .l>a.active>span[data-en]:not(.gf):after,.nav .ddt.active>span[data-en]:not(.gf):after{transform:scaleX(1)}
 @media (prefers-reduced-motion:reduce){.nav .l>a>span[data-en]:not(.gf):after,.nav .ddt>span[data-en]:not(.gf):after{transition:none}}
 </style><style id="tick-css">
 .tkbar{display:flex;gap:10px;align-items:center;margin:22px 0 14px;direction:ltr}
@@ -926,7 +926,7 @@ document.getElementById('langToggle').addEventListener('click',function(){
     spyLinks.forEach(function(a){ a.classList.toggle('active',a.getAttribute('data-spy')===cur); });
   }
   var sk=false;
-  window.addEventListener('scroll',function(){if(!sk){sk=true;requestAnimationFrame(function(){sk=false;spy();});}},{passive:true});
+  var _sl=0;function _spy(){var t=Date.now();if(t-_sl<60)return;_sl=t;spy();}window.addEventListener('scroll',_spy,{passive:true});window.addEventListener('resize',spy);document.addEventListener('DOMContentLoaded',spy);setTimeout(spy,300);setTimeout(spy,1200);
   spy();
 })();
 </script>
