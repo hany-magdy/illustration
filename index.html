@@ -545,7 +545,13 @@ header.nav::after{content:"";position:absolute;left:calc(-1 * clamp(8px,2vw,28px
 .wa-float{position:fixed;bottom:18px;inset-inline-end:18px;padding:14px 18px;border-radius:99px;min-height:48px;height:auto;width:auto;display:flex;align-items:center;gap:8px;box-sizing:border-box}
 .wa-float svg{width:24px;height:24px;flex:none}
 @media(max-width:560px){.wa-float{padding:10px;border-radius:50%;width:44px;height:44px;min-height:44px;justify-content:center;inset-inline-end:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px))}.wa-float span{display:none}}
-</style></head>
+</style><style id="navglass">
+header.nav .l>a,header.nav .ddt{position:relative;isolation:isolate}
+header.nav .l>a::before,header.nav .ddt::before{content:"";position:absolute;left:-10px;right:-10px;top:50%;height:30px;margin-top:-15px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);-webkit-backdrop-filter:blur(12px) saturate(1.5);backdrop-filter:blur(12px) saturate(1.5);box-shadow:0 4px 14px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.3);opacity:0;transition:opacity .16s ease;pointer-events:none;z-index:-1}
+@media(max-width:799px){header.nav .l>a::before,header.nav .ddt::before{height:26px;margin-top:-13px;left:-7px;right:-7px}}
+header.nav .l>a:hover::before,header.nav .l>a:focus-visible::before,header.nav .ddt:hover::before,header.nav .ddt:focus-visible::before,.dd.hov .ddt::before,.dd.open .ddt::before{opacity:1}
+</style>
+</head>
 <body>
 <div id="silk" aria-hidden="true"></div><script>(function(){var e=document.getElementById("silk");function f(){var h=document.querySelector(".hero");if(h){var t=h.getBoundingClientRect().bottom+window.pageYOffset;e.style.top=t+"px";e.style.height="calc(100% - "+t+"px)"}}f();addEventListener("load",f);addEventListener("resize",f)})()</script>
 <header class="nav" id="topnav">
