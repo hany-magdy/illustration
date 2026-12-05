@@ -460,11 +460,11 @@ html[lang="ar"] .grp h3,html[lang="ar"] .grp p{letter-spacing:0;text-transform:n
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.gq .card{background:#17344e}}
 </style><style id="case-fix">.case-actions{display:flex;flex-wrap:wrap;gap:32px 14px;align-items:center;padding:4px 0}</style><style id="navfix">
 .nav .l>a:after,.nav .ddt:after,.nav .r:after{display:none!important}
-.nav .l>a>span[data-en]:not(.gf),.nav .ddt>span[data-en]:not(.gf){position:relative;display:inline-block}
-.nav .l>a>span[data-en]:not(.gf):after,.nav .ddt>span[data-en]:not(.gf):after{content:"";position:absolute;left:-1px;right:-1px;top:calc(50% + 5px);height:2px;border-radius:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .2s ease-out}
-[dir="rtl"] .nav .l>a>span[data-en]:not(.gf):after,[dir="rtl"] .nav .ddt>span[data-en]:not(.gf):after{transform-origin:right}
-.nav .l>a:hover>span[data-en]:not(.gf):after,.dd.hov .ddt>span[data-en]:not(.gf):after,.dd.open .ddt>span[data-en]:not(.gf):after,.nav .l>a.active>span[data-en]:not(.gf):after,.nav .ddt.active>span[data-en]:not(.gf):after{transform:scaleX(1)}
-@media (prefers-reduced-motion:reduce){.nav .l>a>span[data-en]:not(.gf):after,.nav .ddt>span[data-en]:not(.gf):after{transition:none}}
+.nav .l>a>span[data-en]:not(.gf):not(.gs),.nav .ddt>span[data-en]:not(.gf):not(.gs){position:relative;display:inline-block}
+.nav .l>a>span[data-en]:not(.gf):not(.gs):after,.nav .ddt>span[data-en]:not(.gf):not(.gs):after{content:"";position:absolute;left:-1px;right:-1px;top:calc(50% + 5px);height:2px;border-radius:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .2s ease-out}
+[dir="rtl"] .nav .l>a>span[data-en]:not(.gf):not(.gs):after,[dir="rtl"] .nav .ddt>span[data-en]:not(.gf):not(.gs):after{transform-origin:right}
+.nav .l>a:hover>span[data-en]:not(.gf):not(.gs):after,.dd.hov .ddt>span[data-en]:not(.gf):not(.gs):after,.dd.open .ddt>span[data-en]:not(.gf):not(.gs):after,.nav .l>a.active>span[data-en]:not(.gf):not(.gs):after,.nav .ddt.active>span[data-en]:not(.gf):not(.gs):after{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){.nav .l>a>span[data-en]:not(.gf):not(.gs):after,.nav .ddt>span[data-en]:not(.gf):not(.gs):after{transition:none}}
 </style><style id="tick-css">
 .tkbar{display:flex;gap:10px;align-items:center;margin:22px 0 14px;direction:ltr}
 .tkbar button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;min-height:44px;padding:0 18px;font-weight:700;cursor:pointer;font-family:inherit}
