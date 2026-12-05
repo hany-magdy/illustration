@@ -122,7 +122,7 @@ section[id],footer[id]{scroll-margin-top:76px}
 .stat span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#c7d3de;font-weight:700}
 .stat small{display:block;margin-top:5px;font-size:11px;line-height:1.55;color:#a9bfd1;font-weight:600}
 /* marquee — original: white strip, orange dots, 38s loop, pauses on hover, Arabic row in RTL */
-.marquee{overflow:hidden;border-top:1px solid #d7dee5;border-bottom:1px solid #d7dee5;background:#fff;padding:14px 0;direction:ltr}
+.marquee{overflow:hidden;border-top:1px solid #d7dee5;border-bottom:1px solid #d7dee5;background:#fff;padding:14px 0;direction:ltr;margin:0 0 26px}
 .mqrow{display:block}
 .mqar,[dir="rtl"] .mqen{display:none}
 [dir="rtl"] .mqar{display:block}
@@ -468,7 +468,7 @@ html[lang="ar"] .grp h3,html[lang="ar"] .grp p{letter-spacing:0;text-transform:n
 </style><style id="tick-css">
 .tkbar{display:flex;gap:10px;align-items:center;margin:22px 0 14px;direction:ltr}
 .tkbar button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;min-height:44px;padding:0 18px;font-weight:700;cursor:pointer;font-family:inherit}
-.ticker{overflow:hidden;direction:ltr}
+.ticker{overflow:hidden;direction:ltr;margin-bottom:28px}
 .ttrack{display:flex;gap:20px;width:max-content;will-change:transform;backface-visibility:hidden;animation:tkm var(--tkd,60s) linear infinite;animation-direction:var(--tkdir,normal)}
 .ticker.paused .ttrack{animation-play-state:paused}
 @media (hover:hover) and (pointer:fine){.ticker:hover .ttrack,.ticker:focus-within .ttrack{animation-play-state:paused}}
