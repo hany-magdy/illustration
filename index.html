@@ -579,6 +579,7 @@ html[lang="ar"] .tcard .pad .tag,html[lang="ar"] .tcard .pad .meta{font-size:14p
       <button class="fbtn" data-filter="process" type="button" data-en="Process" data-ar="مراحل العمل">Process</button>
       <button class="fbtn" data-filter="stages" type="button" data-en="Stages" data-ar="مراحل الشغل">Stages</button>
     </div>
+    <div class="ticker" id="tickerStrip" aria-hidden="true"></div>
     <div class="workgrid" id="workGrid"></div>
   </div></section>
 
@@ -709,7 +710,7 @@ render('all');
 document.querySelectorAll('.fbtn').forEach(function(btn){
   btn.addEventListener('click',function(){
     document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('active');});
-    btn.classList.add('active'); render(btn.getAttribute('data-filter'));
+    btn.classList.add('active'); var _f=btn.getAttribute('data-filter'); render(_f); if(window.renderTicker) renderTicker(_f);
   });
 });
 var modal=document.getElementById('projModal');
@@ -939,23 +940,23 @@ if(/[?&]lang=ar/.test(location.search))document.getElementById('langToggle').cli
 <script data-goatcounter="https://hanymagdy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script id="tick-js">
 (function(){
-var dirRev=false,paused=false,tm;
+var tk=document.getElementById("tickerStrip");var dirRev=false,paused=false,tm;
 var bar=document.createElement('div');bar.className='tkbar';
 bar.innerHTML='<button type="button" class="tkd" aria-label="Change direction">\u21C4</button><button type="button" class="tkp" aria-label="Pause or play">\u23EF</button>';
-grid.parentNode.insertBefore(bar,grid);
-function setDir(){grid.style.setProperty('--tkdir',dirRev?'reverse':'normal');}
+tk.parentNode.insertBefore(bar,tk);
+function setDir(){tk.style.setProperty('--tkdir',dirRev?'reverse':'normal');}
 bar.querySelector('.tkd').addEventListener('click',function(){dirRev=!dirRev;setDir();});
-bar.querySelector('.tkp').addEventListener('click',function(){paused=!paused;grid.classList.toggle('paused',paused);});
+bar.querySelector('.tkp').addEventListener('click',function(){paused=!paused;tk.classList.toggle('paused',paused);});
 var tx=0,ty=0;
-grid.addEventListener('touchstart',function(e){clearTimeout(tm);var t=e.touches[0];tx=t.clientX;ty=t.clientY;grid.classList.add('paused');},{passive:true});
-grid.addEventListener('touchmove',function(e){var t=e.touches[0];if(Math.abs(t.clientX-tx)>6||Math.abs(t.clientY-ty)>6){clearTimeout(tm);if(!paused)grid.classList.remove('paused');}},{passive:true});
-grid.addEventListener('touchend',function(){clearTimeout(tm);tm=setTimeout(function(){if(!paused)grid.classList.remove('paused');},1800);},{passive:true});
-grid.addEventListener('touchcancel',function(){clearTimeout(tm);if(!paused)grid.classList.remove('paused');},{passive:true});
-render=function(filter){
-  curFilter=filter;grid.innerHTML='';grid.className='ticker';setDir();
+tk.addEventListener('touchstart',function(e){clearTimeout(tm);var t=e.touches[0];tx=t.clientX;ty=t.clientY;tk.classList.add('paused');},{passive:true});
+tk.addEventListener('touchmove',function(e){var t=e.touches[0];if(Math.abs(t.clientX-tx)>6||Math.abs(t.clientY-ty)>6){clearTimeout(tm);if(!paused)tk.classList.remove('paused');}},{passive:true});
+tk.addEventListener('touchend',function(){clearTimeout(tm);tm=setTimeout(function(){if(!paused)tk.classList.remove('paused');},1800);},{passive:true});
+tk.addEventListener('touchcancel',function(){clearTimeout(tm);if(!paused)tk.classList.remove('paused');},{passive:true});
+renderTicker=function(filter){
+  curFilter=filter;tk.innerHTML='';tk.className='ticker';setDir();
   var tr=document.createElement('div');tr.className='ttrack';
   var list=projects.filter(function(p){var g=GOF[p.slug];return filter==='all'||p.cat===filter||filter==='g:'+g;});
-  if(!list.length){grid.className='';grid.innerHTML='<p class="muted">'+(isAr()?'\u0644\u0627 \u064a\u0648\u062c\u062f \u0634\u063a\u0644 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u062a\u0635\u0646\u064a\u0641 \u0628\u0639\u062f.':'No projects in this filter yet.')+'</p>';return;}
+  if(!list.length){tk.className='';tk.innerHTML='<p class="muted">'+(isAr()?'\u0644\u0627 \u064a\u0648\u062c\u062f \u0634\u063a\u0644 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u062a\u0635\u0646\u064a\u0641 \u0628\u0639\u062f.':'No projects in this filter yet.')+'</p>';return;}
   [0,1].forEach(function(copy){
     list.forEach(function(p){
       var n=galList(p).length,g=GROUPS[GOF[p.slug]];
@@ -967,11 +968,11 @@ render=function(filter){
       tr.appendChild(b);
     });
   });
-  grid.appendChild(tr);
+  tk.appendChild(tr);
   tr.style.setProperty('--tkd',Math.max(40,list.length*4)+'s');
-  if('IntersectionObserver' in window){if(window.__tio)window.__tio.disconnect();window.__tio=new IntersectionObserver(function(e){grid.classList.toggle('off',!e[0].isIntersecting);});window.__tio.observe(grid);}
+  if('IntersectionObserver' in window){if(window.__tio)window.__tio.disconnect();window.__tio=new IntersectionObserver(function(e){tk.classList.toggle('off',!e[0].isIntersecting);});window.__tio.observe(tk);}
 };
-render(curFilter);
+renderTicker(curFilter);
 })();
 </script>
 </body>
