@@ -512,8 +512,36 @@ header.nav{padding:0 8px;gap:4px;left:6px;right:6px}
 }
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header.nav{background:rgba(18,53,85,.94)}.ddp{background:#0d2b45}}
 </style>
+<style id="silkcss">
+#silk{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:
+ radial-gradient(70% 55% at 85% 8%,rgba(63,120,166,.30),transparent 70%),
+ radial-gradient(60% 60% at 8% 92%,rgba(27,61,90,.55),transparent 70%),
+ linear-gradient(180deg,#0c1d2c 0%,#0f2538 55%,#0c2033 100%)}
+#silk svg{position:absolute;left:-5%;top:0;width:110%;height:100%;display:block;animation:silkdrift 48s ease-in-out infinite alternate;will-change:transform}
+@keyframes silkdrift{from{transform:translate3d(-2%,0,0)}to{transform:translate3d(2%,1.5%,0)}}
+@media (prefers-reduced-motion:reduce){#silk svg{animation:none}}
+html{background:#0c1d2c}body{background:transparent}
+section.alt{background:rgba(19,46,70,.42)}
+section.dark{background:rgba(27,61,90,.55)}
+section:not(.hero):not(.gq):not(.alt):not(.dark){background:transparent}
+footer{background:rgba(10,24,38,.75)}
+</style>
 </head>
 <body>
+<div id="silk" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sw1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#132e46" stop-opacity=".0"/><stop offset=".5" stop-color="#3f78a6" stop-opacity=".55"/><stop offset="1" stop-color="#0f2538" stop-opacity=".05"/></linearGradient>
+<linearGradient id="sw2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b3d5a" stop-opacity=".0"/><stop offset=".55" stop-color="#2f6290" stop-opacity=".48"/><stop offset="1" stop-color="#123553" stop-opacity=".04"/></linearGradient>
+<linearGradient id="sw3" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0f2538" stop-opacity=".1"/><stop offset=".5" stop-color="#4f87b5" stop-opacity=".38"/><stop offset="1" stop-color="#1b3d5a" stop-opacity=".0"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fb6d6" stop-opacity="0"/><stop offset=".5" stop-color="#a9c9e3" stop-opacity=".95"/><stop offset="1" stop-color="#6b9cc7" stop-opacity="0"/></linearGradient>
+</defs>
+<path d="M-100 250 C 200 80, 480 420, 760 300 S 1240 120, 1560 330 L1560 900 L-100 900Z" fill="url(#sw1)"/>
+<path d="M-100 250 C 200 80, 480 420, 760 300 S 1240 120, 1560 330" fill="none" stroke="url(#rim)" stroke-width="2" opacity="1"/>
+<path d="M-100 480 C 220 330, 520 640, 820 500 S 1260 360, 1560 540 L1560 900 L-100 900Z" fill="url(#sw2)"/>
+<path d="M-100 480 C 220 330, 520 640, 820 500 S 1260 360, 1560 540" fill="none" stroke="url(#rim)" stroke-width="1.6" opacity=".85"/>
+<path d="M-100 720 C 260 600, 560 860, 900 740 S 1280 620, 1560 760 L1560 900 L-100 900Z" fill="url(#sw3)"/>
+<path d="M-100 720 C 260 600, 560 860, 900 740 S 1280 620, 1560 760" fill="none" stroke="url(#rim)" stroke-width="1.4" opacity=".7"/>
+</svg></div>
 <header class="nav" id="topnav">
   <nav class="l" aria-label="Main">
     <a href="#top" class="active" data-spy="top"><span data-en="Home" data-ar="الرئيسية">Home</span></a>
